@@ -1,0 +1,485 @@
+{
+  "extName": {
+    "message": "安全下載助手 (SafeDownload)"
+  },
+  "extShortName": {
+    "message": "SafeDownload"
+  },
+  "extDesc": {
+    "message": "點擊一下快速識別搜尋結果首頁真官網，在連結右側醒目標註，本機加密儲存 API Key，遠離山寨下載站與廣告劫持。"
+  },
+  "actionTitle": {
+    "message": "安全下載助手 (SafeDownload) - 點擊識別目前搜尋頁官網"
+  },
+  "cmdAnalyze": {
+    "message": "一鍵識別目前搜尋頁官網連結"
+  },
+  "badgeOfficial": {
+    "message": "✓ 官網"
+  },
+  "badgeRepo": {
+    "message": "📦 官方源"
+  },
+  "badgeAd": {
+    "message": "⚠ 廣告"
+  },
+  "badgeSuspicious": {
+    "message": "⚠ 疑似山寨"
+  },
+  "badgeThirdParty": {
+    "message": "第三方"
+  },
+  "badgeTooltipPrefix": {
+    "message": "安全下載助手"
+  },
+  "badgeDomainLabel": {
+    "message": "網域"
+  },
+  "fabLabel": {
+    "message": "識別官網"
+  },
+  "fabLoading": {
+    "message": "識別中..."
+  },
+  "fabTooltip": {
+    "message": "安全下載助手：點擊識別本頁官網（可上下拖曳調整位置）"
+  },
+  "toastUnsupported": {
+    "message": "安全下載助手僅在 Google / Bing / 百度 / DuckDuckGo 搜尋結果頁執行"
+  },
+  "toastLoading": {
+    "message": "安全下載助手：正在極速識別本頁官網..."
+  },
+  "toastNoItems": {
+    "message": "未擷取到搜尋結果連結，請重新整理搜尋頁後重試"
+  },
+  "toastDoneLocal": {
+    "message": "本機白名單極速識別：$1 個官方 · $2 個風險（0 AI 消耗）"
+  },
+  "toastDoneLocalNoKey": {
+    "message": "內建白名單已識別：$1 個官方 · $2 個風險（免設定 Key）"
+  },
+  "toastDoneCache": {
+    "message": "識別完成（快取命中）：$1 個官方 · $2 個風險"
+  },
+  "toastDoneLlm": {
+    "message": "識別完成 ($1ms)：$2 個官方 · $3 個風險"
+  },
+  "toastNeedConfig": {
+    "message": "內建白名單未涵蓋該軟體，設定 API Key 即可全網識別"
+  },
+  "toastNeedUnlock": {
+    "message": "API Key 保險箱已鎖定，請輸入主密碼解鎖本次工作階段"
+  },
+  "toastWrongPassphrase": {
+    "message": "主密碼不正確，請重試"
+  },
+  "toastErrorPrefix": {
+    "message": "識別異常："
+  },
+  "toastCloseTip": {
+    "message": "關閉提示"
+  },
+  "btnOpenOptions": {
+    "message": "前往設定"
+  },
+  "btnClearBadges": {
+    "message": "清除標註"
+  },
+  "btnSettings": {
+    "message": "設定"
+  },
+  "btnUnlock": {
+    "message": "解鎖並識別"
+  },
+  "placeholderPassphrase": {
+    "message": "輸入主密碼解鎖本次工作階段..."
+  },
+  "btnSubmitSoftware": {
+    "message": "上傳「$1」請求收錄"
+  },
+  "btnRequestSoftware": {
+    "message": "上傳「$1」請求收錄"
+  },
+  "btnSubmitSoftwareTip": {
+    "message": "僅上傳軟體名稱與語言碼，不包含任何網址或瀏覽記錄"
+  },
+  "btnAlreadySubmitted": {
+    "message": "✓ 「$1」已提交收錄"
+  },
+  "btnSubmitting": {
+    "message": "上傳中..."
+  },
+  "btnSubmitted": {
+    "message": "✓ 已提交，感謝貢獻"
+  },
+  "btnSubmitUnconfigured": {
+    "message": "雲端收錄即將開放"
+  },
+  "btnSubmitFailed": {
+    "message": "提交失敗"
+  },
+  "btnRateLimited": {
+    "message": "今日提交已達上限(5次/天)"
+  },
+  "btnCooldown": {
+    "message": "提交過快，請等待10秒"
+  },
+  "optTitle": {
+    "message": "安全下載助手 (SafeDownload) - 設定"
+  },
+  "optBrandTitle": {
+    "message": "安全下載助手"
+  },
+  "optSubtitle": {
+    "message": "僅在搜尋頁按需執行 · 本機 AES-GCM-256 加密儲存多 Key · 零背景監控"
+  },
+  "optSec1Title": {
+    "message": "1. AI 服務商（支援多 Key / 獨立測速）"
+  },
+  "optAddProvider": {
+    "message": "+ 新增服務商"
+  },
+  "optFallbackLabel": {
+    "message": "主服務商失敗時自動切換下一個可用服務商"
+  },
+  "optEditProviderTitle": {
+    "message": "編輯服務商：$1"
+  },
+  "optNewProviderTitle": {
+    "message": "新增 AI 服務商"
+  },
+  "optPresetsLabel": {
+    "message": "預設："
+  },
+  "optPresetQwen": {
+    "message": "通義千問"
+  },
+  "optPresetSiliconflow": {
+    "message": "矽基流動"
+  },
+  "optFieldName": {
+    "message": "名稱"
+  },
+  "optFieldModel": {
+    "message": "模型（推薦非思考快模型）"
+  },
+  "optFieldApiKey": {
+    "message": "API Key（本機加密，留空維持原 Key）"
+  },
+  "optModelAdvSummary": {
+    "message": "模型進階參數（關閉思考模式 / 逾時 / JSON 格式）"
+  },
+  "optThinkingLabel": {
+    "message": "關閉思考參數"
+  },
+  "optThinkingNone": {
+    "message": "預設不附加（最通用）"
+  },
+  "optThinkingCustom": {
+    "message": "自訂 Extra JSON"
+  },
+  "optTimeoutLabel": {
+    "message": "逾時時間 (ms)"
+  },
+  "optCustomExtraLabel": {
+    "message": "自訂 Extra Body JSON"
+  },
+  "optJsonFormatLabel": {
+    "message": "啟用 response_format: json_object"
+  },
+  "optSaveProvider": {
+    "message": "儲存服務商"
+  },
+  "optCancel": {
+    "message": "取消"
+  },
+  "optNoKey": {
+    "message": "未填 Key"
+  },
+  "optTest": {
+    "message": "測速"
+  },
+  "optEdit": {
+    "message": "編輯"
+  },
+  "optDelete": {
+    "message": "刪除"
+  },
+  "optTesting": {
+    "message": "測速中..."
+  },
+  "optErrNoPermission": {
+    "message": "未授予該介面網域存取權限"
+  },
+  "optErrVaultLocked": {
+    "message": "保險箱已鎖定，請先在下方進階安全設定中解鎖"
+  },
+  "optErrProviderNoKey": {
+    "message": "該服務商尚未填寫 API Key，請點擊「編輯」填寫"
+  },
+  "optErrEmptyBaseOrModel": {
+    "message": "Base URL 與模型名稱不能為空"
+  },
+  "optErrInvalidExtraJson": {
+    "message": "自訂 Extra JSON 格式無效"
+  },
+  "optErrSaveFailed": {
+    "message": "儲存失敗"
+  },
+  "optSec2Title": {
+    "message": "2. 官網白名單快取庫"
+  },
+  "optUpdateCache": {
+    "message": "更新快取庫"
+  },
+  "optClearRemote": {
+    "message": "清空雲端"
+  },
+  "optClearLearned": {
+    "message": "清空學習"
+  },
+  "optRulesLoading": {
+    "message": "內建白名單載入中..."
+  },
+  "optRulesSummary": {
+    "message": "內建 $1 條 · 雲端 $2 條 · 本機已學習 $3 條"
+  },
+  "optRulesUpdatedAt": {
+    "message": "雲端分表 ($1) 上次更新：$2"
+  },
+  "optRulesNotFetched": {
+    "message": "目前使用內建白名單（點擊右側按鈕檢查雲端最新分語言官網庫）"
+  },
+  "optRulesComingSoon": {
+    "message": "雲端官網庫即將開放，目前已內建 $1 條常見軟體官網"
+  },
+  "optRulesFetching": {
+    "message": "正在依瀏覽器語言拉取最新官網快取庫..."
+  },
+  "optRulesUpdatedOk": {
+    "message": "更新成功！已快取 $1 條規則（語言分表: $2）"
+  },
+  "optRulesCleared": {
+    "message": "已清空雲端快取，目前使用內建 $1 條白名單"
+  },
+  "optLearnedCleared": {
+    "message": "已清空本機 AI 學習快取"
+  },
+  "optRulesUpdateFailed": {
+    "message": "更新失敗"
+  },
+  "optSec3Title": {
+    "message": "3. 常用開關"
+  },
+  "optSkipAiTitle": {
+    "message": "本機白名單命中真官網時略過 AI"
+  },
+  "optSkipAiDesc": {
+    "message": "預設開啟，命中常見軟體真官網直接 0ms 出標、0 Token 消耗"
+  },
+  "optFabTitle": {
+    "message": "瀏覽器右邊框貼邊懸浮球（僅搜尋頁動態註冊）"
+  },
+  "optFabDesc": {
+    "message": "平時貼邊半隱藏不打擾，關閉即註銷；也可直接點工具列圖示或按 Alt+Shift+S"
+  },
+  "optShowDomainTitle": {
+    "message": "連結右側按鈕顯示簡化網域"
+  },
+  "optShowDomainDesc": {
+    "message": "在官網/風險按鈕旁同時展示真實根網域"
+  },
+  "optShowThirdPartyTitle": {
+    "message": "顯示灰色「第三方」標籤"
+  },
+  "optShowThirdPartyDesc": {
+    "message": "關閉後僅醒目標出官網、官方源與風險/廣告連結"
+  },
+  "optFabNoPerm": {
+    "message": "未授予搜尋頁權限，懸浮球未開啟"
+  },
+  "optFabEnabled": {
+    "message": "已僅對搜尋頁動態註冊右邊框懸浮球（重新整理搜尋頁生效）"
+  },
+  "optFabDisabled": {
+    "message": "已註銷懸浮球"
+  },
+  "optSaved": {
+    "message": "已儲存"
+  },
+  "optSec4Title": {
+    "message": "4. 意見回饋"
+  },
+  "optFeedbackLabel": {
+    "message": "回饋內容（4~400 字）"
+  },
+  "optFeedbackPlaceholder": {
+    "message": "請輸入遇到的問題、誤判網域或功能建議（4~400 字，勿包含個人敏感資訊）..."
+  },
+  "optSubmitFeedback": {
+    "message": "提交回饋"
+  },
+  "optCopyFeedback": {
+    "message": "複製回饋內容"
+  },
+  "optFeedbackInvalidLen": {
+    "message": "回饋內容長度需在 4~400 字之間"
+  },
+  "optFeedbackOk": {
+    "message": "感謝回饋，我們已收到！"
+  },
+  "optFeedbackRateLimited": {
+    "message": "今日提交次數已達上限（每日 5 次），請明天再試"
+  },
+  "optFeedbackCooldown": {
+    "message": "提交過快，請等待 10 秒後再試"
+  },
+  "optFeedbackGithubOpened": {
+    "message": "已開啟 GitHub Issues 回饋頁面"
+  },
+  "optFeedbackComingSoon": {
+    "message": "雲端回饋通道即將開放，可先點擊「複製回饋內容」儲存文字"
+  },
+  "optFeedbackCopied": {
+    "message": "已複製到剪貼簿"
+  },
+  "optFeedbackCopyFailed": {
+    "message": "複製失敗，請手動複製"
+  },
+  "optFeedbackFailed": {
+    "message": "提交失敗，請稍後重試"
+  },
+  "optSec5Summary": {
+    "message": "進階安全設定（API Key 主密碼鎖）"
+  },
+  "optVaultTitle": {
+    "message": "API Key 加密保險箱"
+  },
+  "optVaultHint": {
+    "message": "全部 Key 僅存本機 chrome.storage.local（絕不同步雲端），經原生 Web Crypto AES-GCM-256 加密落盤，僅在隔離 Background Worker 解密使用。如需防禦本機磁碟讀取惡意程式，請開啟「主密碼鎖」。"
+  },
+  "optVaultModeLabel": {
+    "message": "加密保護模式"
+  },
+  "optVaultModeDevice": {
+    "message": "預設裝置加密（無感防明文掃描）"
+  },
+  "optVaultModePassphrase": {
+    "message": "高安全主密碼鎖（PBKDF2 60萬次 + 記憶體解鎖）"
+  },
+  "optVaultPassLabel": {
+    "message": "設定 / 輸入主密碼（至少 6 字元，永不落盤）"
+  },
+  "optVaultPassPlaceholder": {
+    "message": "輸入主密碼"
+  },
+  "optVaultApply": {
+    "message": "套用加密模式"
+  },
+  "optVaultUnlock": {
+    "message": "解鎖工作階段"
+  },
+  "optVaultLock": {
+    "message": "立即鎖定"
+  },
+  "optVaultClearAll": {
+    "message": "清空全部 Key"
+  },
+  "optVaultBadgeUnlocked": {
+    "message": "主密碼 · 已解鎖"
+  },
+  "optVaultBadgeLocked": {
+    "message": "主密碼 · 已鎖定"
+  },
+  "optVaultSwitchedPass": {
+    "message": "已切換為主密碼鎖定模式（60萬次 PBKDF2 + 記憶體工作階段解鎖）"
+  },
+  "optVaultSwitchedDevice": {
+    "message": "已切換為預設裝置 AES-GCM-256 加密模式"
+  },
+  "optVaultEnterPass": {
+    "message": "請先在主密碼框輸入密碼"
+  },
+  "optVaultUnlockedOk": {
+    "message": "已解鎖本次瀏覽器工作階段"
+  },
+  "optVaultLockedOk": {
+    "message": "已清除記憶體工作階段金鑰並鎖定"
+  },
+  "optVaultClearedOk": {
+    "message": "已清空本機所有加密儲存的 API Key"
+  },
+  "optSwitchFailed": {
+    "message": "切換失敗"
+  },
+  "errKeyEmpty": {
+    "message": "API Key 不能為空"
+  },
+  "errVaultLockedSave": {
+    "message": "主密碼保險箱已鎖定，請先在進階安全設定中解鎖後再儲存新 Key"
+  },
+  "errVaultUnlockBeforeSwitch": {
+    "message": "切換模式前請先解鎖目前主密碼"
+  },
+  "errVaultWrongOldPass": {
+    "message": "目前主密碼驗證失敗，無法遷移已儲存的 API Key"
+  },
+  "errPassTooShort": {
+    "message": "主密碼至少需要 6 個字元"
+  },
+  "errRemoteRulesInvalid": {
+    "message": "遠端規則格式無效，應為 JSON 陣列或 { \"rules\": [...] }"
+  },
+  "errRemoteRulesNotConfigured": {
+    "message": "雲端官網庫網址尚未設定"
+  },
+  "errRemoteRulesHttp": {
+    "message": "拉取遠端官網庫失敗 (HTTP $1)"
+  },
+  "errEmptyBaseUrl": {
+    "message": "Base URL 不可為空"
+  },
+  "errInsecureHttpUrl": {
+    "message": "遠端介面必須使用 HTTPS（僅 localhost 本機允許 HTTP）"
+  },
+  "errEmptyModelResp": {
+    "message": "模型回傳為空"
+  },
+  "errRequestTimeout": {
+    "message": "請求逾時"
+  },
+  "errTestTimeout": {
+    "message": "連線逾時 (12s)"
+  },
+  "errAllProvidersFailed": {
+    "message": "全部可用服務商均請求失敗"
+  },
+  "errUnknown": {
+    "message": "未知錯誤"
+  },
+  "errUnlockRateLimited": {
+    "message": "密碼錯誤次數過多，請等待 $1 秒後再試"
+  },
+  "optDefaultProviderName": {
+    "message": "預設服務商"
+  },
+  "optUnnamedProvider": {
+    "message": "未命名"
+  },
+  "optCustomProvider": {
+    "message": "自訂"
+  },
+  "optLangBadge": {
+    "message": "語言: $1"
+  },
+  "optFooterText": {
+    "message": "安全下載助手 SafeDownload · 非商用開源授權 · Chrome & Microsoft Edge"
+  },
+  "optDeleteKey": {
+    "message": "刪除目前 Key"
+  },
+  "optKeyCleared": {
+    "message": "已刪除該服務商的 API Key"
+  }
+}

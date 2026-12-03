@@ -1,0 +1,26 @@
+{
+  "name": "safedownload",
+  "version": "0.1.0",
+  "description": "安全下载助手 (SafeDownload) - 一键识别搜索结果首页真官网的 Chrome/Edge 开源插件",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "dev:edge": "wxt -b edge",
+    "build": "wxt build",
+    "build:edge": "wxt build -b edge",
+    "zip": "wxt zip",
+    "zip:edge": "wxt zip -b edge",
+    "typecheck": "tsc --noEmit",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "tldts": "^7.0.19"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.8",
+    "typescript": "^5.8.2",
+    "wxt": "^0.20.6"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0"
+}

@@ -1,0 +1,9 @@
+node_modules
+.output
+.wxt
+*.zip
+.DS_Store
+.env
+.env.*
+.dev.vars
+.wrangler

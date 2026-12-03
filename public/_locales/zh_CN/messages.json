@@ -1,0 +1,485 @@
+{
+  "extName": {
+    "message": "安全下载助手 (SafeDownload)"
+  },
+  "extShortName": {
+    "message": "SafeDownload"
+  },
+  "extDesc": {
+    "message": "点击一下快速识别搜索结果首页真官网，在链接右侧醒目标注，本地加密存储 API Key，远离山寨下载站与广告劫持。"
+  },
+  "actionTitle": {
+    "message": "安全下载助手 (SafeDownload) - 点击识别当前搜索页官网"
+  },
+  "cmdAnalyze": {
+    "message": "一键识别当前搜索页官网链接"
+  },
+  "badgeOfficial": {
+    "message": "✓ 官网"
+  },
+  "badgeRepo": {
+    "message": "📦 官方源"
+  },
+  "badgeAd": {
+    "message": "⚠ 广告"
+  },
+  "badgeSuspicious": {
+    "message": "⚠ 疑似山寨"
+  },
+  "badgeThirdParty": {
+    "message": "第三方"
+  },
+  "badgeTooltipPrefix": {
+    "message": "安全下载助手"
+  },
+  "badgeDomainLabel": {
+    "message": "域名"
+  },
+  "fabLabel": {
+    "message": "识别官网"
+  },
+  "fabLoading": {
+    "message": "识别中..."
+  },
+  "fabTooltip": {
+    "message": "安全下载助手：点击识别本页官网（可上下拖动调整位置）"
+  },
+  "toastUnsupported": {
+    "message": "安全下载助手仅在百度 / Bing / Google / DuckDuckGo 搜索结果页运行"
+  },
+  "toastLoading": {
+    "message": "安全下载助手：正在极速识别本页官网..."
+  },
+  "toastNoItems": {
+    "message": "未提取到搜索结果链接，请刷新搜索页后重试"
+  },
+  "toastDoneLocal": {
+    "message": "本地白名单极速识别：$1 个官方 · $2 个风险（0 AI 消耗）"
+  },
+  "toastDoneLocalNoKey": {
+    "message": "内置白名单已识别：$1 个官方 · $2 个风险（免配置 Key）"
+  },
+  "toastDoneCache": {
+    "message": "识别完成（缓存命中）：$1 个官方 · $2 个风险"
+  },
+  "toastDoneLlm": {
+    "message": "识别完成 ($1ms)：$2 个官方 · $3 个风险"
+  },
+  "toastNeedConfig": {
+    "message": "内置白名单未覆盖该软件，配置 API Key 即可全网识别"
+  },
+  "toastNeedUnlock": {
+    "message": "API Key 保险箱已锁定，请输入主密码解锁本次会话"
+  },
+  "toastWrongPassphrase": {
+    "message": "主密码不正确，请重试"
+  },
+  "toastErrorPrefix": {
+    "message": "识别异常："
+  },
+  "toastCloseTip": {
+    "message": "关闭提示"
+  },
+  "btnOpenOptions": {
+    "message": "前往设置"
+  },
+  "btnClearBadges": {
+    "message": "清除标注"
+  },
+  "btnSettings": {
+    "message": "设置"
+  },
+  "btnUnlock": {
+    "message": "解锁并识别"
+  },
+  "placeholderPassphrase": {
+    "message": "输入主密码解锁本次会话..."
+  },
+  "btnSubmitSoftware": {
+    "message": "上传「$1」请求收录"
+  },
+  "btnRequestSoftware": {
+    "message": "上传「$1」请求收录"
+  },
+  "btnSubmitSoftwareTip": {
+    "message": "仅上传软件名称与语言码，不包含任何网址或搜索记录"
+  },
+  "btnAlreadySubmitted": {
+    "message": "✓ 「$1」已提交收录"
+  },
+  "btnSubmitting": {
+    "message": "上传中..."
+  },
+  "btnSubmitted": {
+    "message": "✓ 已提交，感谢贡献"
+  },
+  "btnSubmitUnconfigured": {
+    "message": "云端收录即将开放"
+  },
+  "btnSubmitFailed": {
+    "message": "提交失败"
+  },
+  "btnRateLimited": {
+    "message": "今日提交已达上限(5次/天)"
+  },
+  "btnCooldown": {
+    "message": "提交过快，请等待10秒"
+  },
+  "optTitle": {
+    "message": "安全下载助手 (SafeDownload) - 设置"
+  },
+  "optBrandTitle": {
+    "message": "安全下载助手"
+  },
+  "optSubtitle": {
+    "message": "仅在搜索页按需运行 · 本地 AES-GCM-256 加密保存多 Key · 零后台监控"
+  },
+  "optSec1Title": {
+    "message": "1. AI 服务商（支持多 Key / 独立测速）"
+  },
+  "optAddProvider": {
+    "message": "+ 添加服务商"
+  },
+  "optFallbackLabel": {
+    "message": "主服务商失败时自动切换下一个可用服务商"
+  },
+  "optEditProviderTitle": {
+    "message": "编辑服务商：$1"
+  },
+  "optNewProviderTitle": {
+    "message": "新增 AI 服务商"
+  },
+  "optPresetsLabel": {
+    "message": "预设："
+  },
+  "optPresetQwen": {
+    "message": "通义千问"
+  },
+  "optPresetSiliconflow": {
+    "message": "硅基流动"
+  },
+  "optFieldName": {
+    "message": "名称"
+  },
+  "optFieldModel": {
+    "message": "模型（推荐非思考快模型）"
+  },
+  "optFieldApiKey": {
+    "message": "API Key（本地加密，留空保持原 Key）"
+  },
+  "optModelAdvSummary": {
+    "message": "模型高级参数（关闭思考模式 / 超时 / JSON 格式）"
+  },
+  "optThinkingLabel": {
+    "message": "关闭思考参数"
+  },
+  "optThinkingNone": {
+    "message": "默认不附加（最通用）"
+  },
+  "optThinkingCustom": {
+    "message": "自定义 Extra JSON"
+  },
+  "optTimeoutLabel": {
+    "message": "超时时间 (ms)"
+  },
+  "optCustomExtraLabel": {
+    "message": "自定义 Extra Body JSON"
+  },
+  "optJsonFormatLabel": {
+    "message": "启用 response_format: json_object"
+  },
+  "optSaveProvider": {
+    "message": "保存服务商"
+  },
+  "optCancel": {
+    "message": "取消"
+  },
+  "optNoKey": {
+    "message": "未填 Key"
+  },
+  "optTest": {
+    "message": "测速"
+  },
+  "optEdit": {
+    "message": "编辑"
+  },
+  "optDelete": {
+    "message": "删除"
+  },
+  "optTesting": {
+    "message": "测速中..."
+  },
+  "optErrNoPermission": {
+    "message": "未授予该接口域名访问权限"
+  },
+  "optErrVaultLocked": {
+    "message": "保险箱已锁定，请先在下方高级安全设置中解锁"
+  },
+  "optErrProviderNoKey": {
+    "message": "该服务商尚未填写 API Key，请点击“编辑”填写"
+  },
+  "optErrEmptyBaseOrModel": {
+    "message": "Base URL 与模型名称不能为空"
+  },
+  "optErrInvalidExtraJson": {
+    "message": "自定义 Extra JSON 格式无效"
+  },
+  "optErrSaveFailed": {
+    "message": "保存失败"
+  },
+  "optSec2Title": {
+    "message": "2. 官网白名单缓存库"
+  },
+  "optUpdateCache": {
+    "message": "更新缓存库"
+  },
+  "optClearRemote": {
+    "message": "清空云端"
+  },
+  "optClearLearned": {
+    "message": "清空学习"
+  },
+  "optRulesLoading": {
+    "message": "内置白名单加载中..."
+  },
+  "optRulesSummary": {
+    "message": "内置 $1 条 · 云端 $2 条 · 本机已学习 $3 条"
+  },
+  "optRulesUpdatedAt": {
+    "message": "云端分表 ($1) 上次更新：$2"
+  },
+  "optRulesNotFetched": {
+    "message": "当前使用内置白名单（点击右侧按钮检查云端最新分语言官网库）"
+  },
+  "optRulesComingSoon": {
+    "message": "云端官网库即将开放，当前已内置 $1 条常见软件官网"
+  },
+  "optRulesFetching": {
+    "message": "正在按浏览器语言拉取最新官网缓存库..."
+  },
+  "optRulesUpdatedOk": {
+    "message": "更新成功！已缓存 $1 条规则（语言分表: $2）"
+  },
+  "optRulesCleared": {
+    "message": "已清空云端缓存，当前使用内置 $1 条白名单"
+  },
+  "optLearnedCleared": {
+    "message": "已清空本机 AI 学习缓存"
+  },
+  "optRulesUpdateFailed": {
+    "message": "更新失败"
+  },
+  "optSec3Title": {
+    "message": "3. 常用开关"
+  },
+  "optSkipAiTitle": {
+    "message": "本地白名单命中真官网时跳过 AI"
+  },
+  "optSkipAiDesc": {
+    "message": "默认开启，命中常见软件真官网直接 0ms 出标、0 Token 消耗"
+  },
+  "optFabTitle": {
+    "message": "浏览器右边框贴边悬浮球（仅搜索页动态注册）"
+  },
+  "optFabDesc": {
+    "message": "平时贴边半隐藏不打扰，关闭即注销；也可直接点工具栏图标或按 Alt+Shift+S"
+  },
+  "optShowDomainTitle": {
+    "message": "链接右侧按钮显示简化域名"
+  },
+  "optShowDomainDesc": {
+    "message": "在官网/风险按钮旁同时展示真实根域名"
+  },
+  "optShowThirdPartyTitle": {
+    "message": "显示灰色“第三方”标签"
+  },
+  "optShowThirdPartyDesc": {
+    "message": "关闭后仅醒目标出官网、官方源与风险/广告链接"
+  },
+  "optFabNoPerm": {
+    "message": "未授予搜索页权限，悬浮球未开启"
+  },
+  "optFabEnabled": {
+    "message": "已仅对搜索页动态注册右边框悬浮球（刷新搜索页生效）"
+  },
+  "optFabDisabled": {
+    "message": "已注销悬浮球"
+  },
+  "optSaved": {
+    "message": "已保存"
+  },
+  "optSec4Title": {
+    "message": "4. 意见反馈"
+  },
+  "optFeedbackLabel": {
+    "message": "反馈内容（4~400 字）"
+  },
+  "optFeedbackPlaceholder": {
+    "message": "请输入遇到的问题、误判域名或功能建议（4~400 字，勿包含个人敏感信息）..."
+  },
+  "optSubmitFeedback": {
+    "message": "提交反馈"
+  },
+  "optCopyFeedback": {
+    "message": "复制反馈内容"
+  },
+  "optFeedbackInvalidLen": {
+    "message": "反馈内容长度需在 4~400 字之间"
+  },
+  "optFeedbackOk": {
+    "message": "感谢反馈，我们已收到！"
+  },
+  "optFeedbackRateLimited": {
+    "message": "今日提交次数已达上限（每日 5 次），请明天再试"
+  },
+  "optFeedbackCooldown": {
+    "message": "提交过快，请等待 10 秒后再试"
+  },
+  "optFeedbackGithubOpened": {
+    "message": "已打开 GitHub Issues 反馈页面"
+  },
+  "optFeedbackComingSoon": {
+    "message": "云端反馈通道即将开放，可先点击“复制反馈内容”保存文本"
+  },
+  "optFeedbackCopied": {
+    "message": "已复制到剪贴板"
+  },
+  "optFeedbackCopyFailed": {
+    "message": "复制失败，请手动复制"
+  },
+  "optFeedbackFailed": {
+    "message": "提交失败，请稍后重试"
+  },
+  "optSec5Summary": {
+    "message": "高级安全设置（API Key 主密码锁）"
+  },
+  "optVaultTitle": {
+    "message": "API Key 加密保险箱"
+  },
+  "optVaultHint": {
+    "message": "全部 Key 仅存本机 chrome.storage.local（绝不同步云端），经原生 Web Crypto AES-GCM-256 加密落盘，仅在隔离 Background Worker 解密使用。如需防御本机磁盘读取木马，请开启“主密码锁”。"
+  },
+  "optVaultModeLabel": {
+    "message": "加密保护模式"
+  },
+  "optVaultModeDevice": {
+    "message": "默认设备加密（无感防明文扫描）"
+  },
+  "optVaultModePassphrase": {
+    "message": "高安全主密码锁（PBKDF2 60万次 + 内存解锁）"
+  },
+  "optVaultPassLabel": {
+    "message": "设置 / 输入主密码（至少 6 位，永不落盘）"
+  },
+  "optVaultPassPlaceholder": {
+    "message": "输入主密码"
+  },
+  "optVaultApply": {
+    "message": "应用加密模式"
+  },
+  "optVaultUnlock": {
+    "message": "解锁会话"
+  },
+  "optVaultLock": {
+    "message": "立即锁定"
+  },
+  "optVaultClearAll": {
+    "message": "清空全部 Key"
+  },
+  "optVaultBadgeUnlocked": {
+    "message": "主密码 · 已解锁"
+  },
+  "optVaultBadgeLocked": {
+    "message": "主密码 · 已锁定"
+  },
+  "optVaultSwitchedPass": {
+    "message": "已切换为主密码锁定模式（60万次 PBKDF2 + 内存会话解锁）"
+  },
+  "optVaultSwitchedDevice": {
+    "message": "已切换为默认设备 AES-GCM-256 加密模式"
+  },
+  "optVaultEnterPass": {
+    "message": "请先在主密码框输入密码"
+  },
+  "optVaultUnlockedOk": {
+    "message": "已解锁本次浏览器会话"
+  },
+  "optVaultLockedOk": {
+    "message": "已清除内存会话密钥并锁定"
+  },
+  "optVaultClearedOk": {
+    "message": "已清空本地所有加密保存的 API Key"
+  },
+  "optSwitchFailed": {
+    "message": "切换失败"
+  },
+  "errKeyEmpty": {
+    "message": "API Key 不能为空"
+  },
+  "errVaultLockedSave": {
+    "message": "主密码保险箱已锁定，请先在高级安全设置中解锁后再保存新 Key"
+  },
+  "errVaultUnlockBeforeSwitch": {
+    "message": "切换模式前请先解锁当前主密码"
+  },
+  "errVaultWrongOldPass": {
+    "message": "当前主密码校验失败，无法迁移已保存的 API Key"
+  },
+  "errPassTooShort": {
+    "message": "主密码至少需要 6 位"
+  },
+  "errRemoteRulesInvalid": {
+    "message": "远程规则格式无效，应为 JSON 数组或 { \"rules\": [...] }"
+  },
+  "errRemoteRulesNotConfigured": {
+    "message": "云端官网库地址尚未配置"
+  },
+  "errRemoteRulesHttp": {
+    "message": "拉取远程官网库失败 (HTTP $1)"
+  },
+  "errEmptyBaseUrl": {
+    "message": "Base URL 不能为空"
+  },
+  "errInsecureHttpUrl": {
+    "message": "远程接口必须使用 HTTPS（仅 localhost 本机允许 HTTP）"
+  },
+  "errEmptyModelResp": {
+    "message": "模型返回为空"
+  },
+  "errRequestTimeout": {
+    "message": "请求超时"
+  },
+  "errTestTimeout": {
+    "message": "连接超时 (12s)"
+  },
+  "errAllProvidersFailed": {
+    "message": "全部可用服务商均请求失败"
+  },
+  "errUnknown": {
+    "message": "未知错误"
+  },
+  "errUnlockRateLimited": {
+    "message": "密码错误次数过多，请等待 $1 秒后再试"
+  },
+  "optDefaultProviderName": {
+    "message": "默认服务商"
+  },
+  "optUnnamedProvider": {
+    "message": "未命名"
+  },
+  "optCustomProvider": {
+    "message": "自定义"
+  },
+  "optLangBadge": {
+    "message": "语言: $1"
+  },
+  "optFooterText": {
+    "message": "安全下载助手 SafeDownload · 非商用开源协议 · Chrome & Microsoft Edge"
+  },
+  "optDeleteKey": {
+    "message": "删除当前 Key"
+  },
+  "optKeyCleared": {
+    "message": "已删除该服务商的 API Key"
+  }
+}

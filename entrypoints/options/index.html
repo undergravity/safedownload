@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="manifest.open_in_tab" content="true" />
+    <title>SafeDownload Settings</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="brand">
+          <div class="logo">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+          </div>
+          <div>
+            <h1><span data-i18n="optBrandTitle">SafeDownload</span> <span id="brandSub">SafeDownload</span></h1>
+            <p class="subtitle" data-i18n="optSubtitle">On-demand search page detector · Local AES-GCM-256 encrypted keys · Zero telemetry</p>
+          </div>
+        </div>
+      </header>
+
+      <main class="stack">
+        <!-- 1. Multi-Provider / Multi-Key -->
+        <section class="card">
+          <div class="card-head">
+            <h2 data-i18n="optSec1Title">1. AI Providers (Multi-Key)</h2>
+            <button type="button" id="addProviderBtn" class="btn primary sm" data-i18n="optAddProvider">+ Add Provider</button>
+          </div>
+
+          <div id="providerList" class="provider-list"></div>
+
+          <label class="inline-check">
+            <input id="enableProviderFallback" type="checkbox" checked />
+            <span data-i18n="optFallbackLabel">Auto-fallback to next provider with key when primary fails</span>
+          </label>
+
+          <!-- Inline add/edit form -->
+          <div id="providerEditor" class="editor hidden">
+            <div class="editor-head">
+              <strong id="editorTitle">Edit Provider</strong>
+              <button type="button" id="closeEditorBtn" class="icon-close">×</button>
+            </div>
+
+            <div class="presets">
+              <span class="presets-label" data-i18n="optPresetsLabel">Presets:</span>
+              <button type="button" class="preset-btn" data-preset="deepseek">DeepSeek</button>
+              <button type="button" class="preset-btn" data-preset="qwen" data-i18n="optPresetQwen">Qwen</button>
+              <button type="button" class="preset-btn" data-preset="openai">OpenAI</button>
+              <button type="button" class="preset-btn" data-preset="siliconflow" data-i18n="optPresetSiliconflow">SiliconFlow</button>
+              <button type="button" class="preset-btn" data-preset="openrouter">OpenRouter</button>
+              <button type="button" class="preset-btn" data-preset="ollama">Ollama</button>
+            </div>
+
+            <div class="grid-2">
+              <label class="field">
+                <span data-i18n="optFieldName">Name</span>
+                <input id="edName" type="text" placeholder="DeepSeek" />
+              </label>
+              <label class="field">
+                <span data-i18n="optFieldModel">Model (Fast Non-thinking)</span>
+                <input id="edModel" type="text" placeholder="deepseek-chat / gpt-4o-mini" />
+              </label>
+            </div>
+
+            <div class="grid-2">
+              <label class="field">
+                <span>Base URL</span>
+                <input id="edBaseUrl" type="url" placeholder="https://api.deepseek.com/v1" />
+              </label>
+              <label class="field">
+                <span data-i18n="optFieldApiKey">API Key (Encrypted locally, leave blank to keep)</span>
+                <input id="edApiKey" type="password" placeholder="sk-..." autocomplete="new-password" />
+              </label>
+            </div>
+
+            <details class="sub-details">
+              <summary data-i18n="optModelAdvSummary">Model Advanced Options (Non-thinking / Timeout / JSON)</summary>
+              <div class="sub-details-body">
+                <div class="grid-2">
+                  <label class="field">
+                    <span data-i18n="optThinkingLabel">Disable Thinking Parameter</span>
+                    <select id="edThinkingMode">
+                      <option value="none" data-i18n="optThinkingNone">Default (None, best compatibility)</option>
+                      <option value="openai_reasoning_none">OpenAI (reasoning_effort: "none")</option>
+                      <option value="qwen_disable_thinking">Qwen / vLLM (enable_thinking: false)</option>
+                      <option value="custom" data-i18n="optThinkingCustom">Custom Extra JSON</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span data-i18n="optTimeoutLabel">Timeout (ms)</span>
+                    <input id="edTimeoutMs" type="number" min="3000" max="60000" step="1000" value="15000" />
+                  </label>
+                </div>
+                <label class="field hidden" id="edCustomExtraWrap">
+                  <span data-i18n="optCustomExtraLabel">Custom Extra Body JSON</span>
+                  <input id="edCustomExtraJson" type="text" placeholder='{"enable_thinking": false}' />
+                </label>
+                <label class="inline-check">
+                  <input id="edUseJsonFormat" type="checkbox" checked />
+                  <span data-i18n="optJsonFormatLabel">Enable response_format: json_object</span>
+                </label>
+              </div>
+            </details>
+
+            <div class="actions">
+              <button type="button" id="saveProviderBtn" class="btn primary sm" data-i18n="optSaveProvider">Save Provider</button>
+              <button type="button" id="deleteKeyBtn" class="btn danger sm hidden" data-i18n="optDeleteKey">Remove API Key</button>
+              <button type="button" id="cancelEditorBtn" class="btn secondary sm" data-i18n="optCancel">Cancel</button>
+              <span id="editorStatus" class="status-text"></span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. Official Website Cache -->
+        <section class="card">
+          <div class="card-head">
+            <h2 data-i18n="optSec2Title">2. Official Website Cache</h2>
+            <span id="langBadge" class="pill">lang: en</span>
+          </div>
+
+          <div class="cache-row">
+            <div>
+              <div id="rulesSummaryText" class="cache-stats" data-i18n="optRulesLoading">Loading built-in list...</div>
+              <div id="rulesUpdatedText" class="cache-sub" data-i18n="optRulesNotFetched">Using built-in list</div>
+            </div>
+            <div class="cache-btns">
+              <button type="button" id="updateRulesBtn" class="btn primary sm" data-i18n="optUpdateCache">Update Cache</button>
+              <button type="button" id="clearRemoteRulesBtn" class="btn secondary sm hidden" data-i18n="optClearRemote">Reset</button>
+              <button type="button" id="clearLearnedRulesBtn" class="btn secondary sm hidden" data-i18n="optClearLearned">Clear Learned</button>
+            </div>
+          </div>
+          <div id="rulesStatusMsg" class="status-text" style="margin-top: 8px"></div>
+        </section>
+
+        <!-- 3. Preferences -->
+        <section class="card">
+          <div class="card-head">
+            <h2 data-i18n="optSec3Title">3. Preferences</h2>
+          </div>
+
+          <div class="toggles">
+            <label class="switch-item">
+              <div>
+                <strong data-i18n="optSkipAiTitle">Skip AI when built-in/cached list finds official site</strong>
+                <p data-i18n="optSkipAiDesc">Enabled by default: 0ms instant badge with 0 API cost</p>
+              </div>
+              <input id="skipLlmWhenLocalFoundOfficial" type="checkbox" checked />
+            </label>
+
+            <label class="switch-item">
+              <div>
+                <strong data-i18n="optFabTitle">Right-edge floating button (Search pages only)</strong>
+                <p data-i18n="optFabDesc">Auto-hidden on right edge; unregistered when off</p>
+              </div>
+              <input id="enableFloatingBall" type="checkbox" />
+            </label>
+
+            <label class="switch-item">
+              <div>
+                <strong data-i18n="optShowDomainTitle">Show domain name on right-side badge</strong>
+                <p data-i18n="optShowDomainDesc">Display root domain next to the verdict badge</p>
+              </div>
+              <input id="showDomainOnBadge" type="checkbox" checked />
+            </label>
+
+            <label class="switch-item">
+              <div>
+                <strong data-i18n="optShowThirdPartyTitle">Show gray '3rd-Party' badges</strong>
+                <p data-i18n="optShowThirdPartyDesc">Turn off to only highlight official & risk results</p>
+              </div>
+              <input id="showThirdPartyBadge" type="checkbox" checked />
+            </label>
+          </div>
+          <div id="prefStatusMsg" class="status-text" style="margin-top: 8px"></div>
+        </section>
+
+        <!-- 4. Feedback (Text Only) -->
+        <section class="card">
+          <div class="card-head">
+            <h2 data-i18n="optSec4Title">4. Feedback</h2>
+          </div>
+
+          <label class="field">
+            <span data-i18n="optFeedbackLabel">Message (4–400 chars)</span>
+            <textarea
+              id="feedbackContentInput"
+              rows="3"
+              maxlength="400"
+              data-i18n-placeholder="optFeedbackPlaceholder"
+              placeholder="Share bugs, false positives, or feature ideas..."
+            ></textarea>
+          </label>
+
+          <div class="actions">
+            <button type="button" id="submitFeedbackBtn" class="btn primary sm" data-i18n="optSubmitFeedback">Submit Feedback</button>
+            <button type="button" id="copyFeedbackBtn" class="btn secondary sm hidden" data-i18n="optCopyFeedback">Copy Text</button>
+            <span id="feedbackStatusMsg" class="status-text"></span>
+          </div>
+        </section>
+
+        <!-- 5. Advanced Security Settings (Collapsed by default) -->
+        <details class="card accordion">
+          <summary class="accordion-summary">
+            <span data-i18n="optSec5Summary">Advanced Security Settings (API Key Master Lock)</span>
+            <span id="vaultMiniBadge" class="pill">AES-GCM-256</span>
+          </summary>
+
+          <div class="accordion-body">
+            <div class="adv-block">
+              <h3 data-i18n="optVaultTitle">API Key Encryption Vault</h3>
+              <p class="hint" data-i18n="optVaultHint">
+                All keys are stored strictly in local chrome.storage.local (never synced), encrypted via Web Crypto AES-GCM-256, and decrypted only inside the isolated Background Worker.
+              </p>
+
+              <div class="grid-2">
+                <label class="field">
+                  <span data-i18n="optVaultModeLabel">Encryption Mode</span>
+                  <select id="vaultModeSelect">
+                    <option value="device" data-i18n="optVaultModeDevice">Device Encryption</option>
+                    <option value="passphrase" data-i18n="optVaultModePassphrase">Master Passphrase Lock</option>
+                  </select>
+                </label>
+                <label class="field hidden" id="vaultPassphraseWrap">
+                  <span data-i18n="optVaultPassLabel">Master Passphrase (min 6 chars)</span>
+                  <input
+                    id="vaultPassphraseInput"
+                    type="password"
+                    data-i18n-placeholder="optVaultPassPlaceholder"
+                    placeholder="Enter master passphrase"
+                    autocomplete="new-password"
+                  />
+                </label>
+              </div>
+
+              <div class="actions">
+                <button type="button" id="applyVaultModeBtn" class="btn secondary sm" data-i18n="optVaultApply">Apply Mode</button>
+                <button type="button" id="unlockVaultBtn" class="btn primary sm hidden" data-i18n="optVaultUnlock">Unlock Session</button>
+                <button type="button" id="lockVaultBtn" class="btn secondary sm hidden" data-i18n="optVaultLock">Lock Now</button>
+                <button type="button" id="clearAllKeysBtn" class="btn danger sm" data-i18n="optVaultClearAll">Clear All Keys</button>
+                <span id="vaultStatusMsg" class="status-text"></span>
+              </div>
+            </div>
+          </div>
+        </details>
+      </main>
+
+      <footer class="footer" data-i18n="optFooterText">
+        SafeDownload · PolyForm Noncommercial 1.0.0 · Chrome & Microsoft Edge
+      </footer>
+    </div>
+
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

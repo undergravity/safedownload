@@ -1,0 +1,4651 @@
+[
+  {
+    "keywords": [
+      "7-zip",
+      "7zip",
+      "7z"
+    ],
+    "domains": [
+      "7-zip.org"
+    ],
+    "repos": [
+      "github.com/ip7z/7zip"
+    ]
+  },
+  {
+    "keywords": [
+      "winrar"
+    ],
+    "domains": [
+      "rarlab.com",
+      "win-rar.com"
+    ]
+  },
+  {
+    "keywords": [
+      "bandizip",
+      "honeyview",
+      "bandisoft"
+    ],
+    "domains": [
+      "bandisoft.com"
+    ]
+  },
+  {
+    "keywords": [
+      "peazip"
+    ],
+    "domains": [
+      "peazip.github.io"
+    ],
+    "repos": [
+      "github.com/peazip/peazip"
+    ]
+  },
+  {
+    "keywords": [
+      "nanazip"
+    ],
+    "domains": [],
+    "repos": [
+      "github.com/m2team/nanazip"
+    ]
+  },
+  {
+    "keywords": [
+      "winzip"
+    ],
+    "domains": [
+      "winzip.com"
+    ]
+  },
+  {
+    "keywords": [
+      "微信",
+      "wechat"
+    ],
+    "domains": [
+      "weixin.qq.com",
+      "wechat.com"
+    ]
+  },
+  {
+    "keywords": [
+      "qq",
+      "腾讯qq",
+      "qq9"
+    ],
+    "domains": [
+      "im.qq.com"
+    ]
+  },
+  {
+    "keywords": [
+      "tim",
+      "腾讯tim"
+    ],
+    "domains": [
+      "office.qq.com",
+      "im.qq.com"
+    ]
+  },
+  {
+    "keywords": [
+      "企业微信",
+      "wecom"
+    ],
+    "domains": [
+      "work.weixin.qq.com"
+    ]
+  },
+  {
+    "keywords": [
+      "钉钉",
+      "dingtalk"
+    ],
+    "domains": [
+      "dingtalk.com"
+    ]
+  },
+  {
+    "keywords": [
+      "飞书",
+      "lark",
+      "feishu"
+    ],
+    "domains": [
+      "feishu.cn",
+      "larksuite.com"
+    ]
+  },
+  {
+    "keywords": [
+      "腾讯会议",
+      "voov"
+    ],
+    "domains": [
+      "meeting.tencent.com",
+      "voovmeeting.com"
+    ]
+  },
+  {
+    "keywords": [
+      "zoom"
+    ],
+    "domains": [
+      "zoom.us",
+      "zoom.com"
+    ]
+  },
+  {
+    "keywords": [
+      "teams",
+      "microsoft teams"
+    ],
+    "domains": [
+      "microsoft.com"
+    ]
+  },
+  {
+    "keywords": [
+      "slack"
+    ],
+    "domains": [
+      "slack.com"
+    ]
+  },
+  {
+    "keywords": [
+      "telegram",
+      "电报"
+    ],
+    "domains": [
+      "telegram.org"
+    ]
+  },
+  {
+    "keywords": [
+      "discord"
+    ],
+    "domains": [
+      "discord.com"
+    ]
+  },
+  {
+    "keywords": [
+      "whatsapp"
+    ],
+    "domains": [
+      "whatsapp.com"
+    ]
+  },
+  {
+    "keywords": [
+      "signal"
+    ],
+    "domains": [
+      "signal.org"
+    ]
+  },
+  {
+    "keywords": [
+      "line"
+    ],
+    "domains": [
+      "line.me"
+    ]
+  },
+  {
+    "keywords": [
+      "skype"
+    ],
+    "domains": [
+      "skype.com"
+    ]
+  },
+  {
+    "keywords": [
+      "thunderbird",
+      "雷鸟邮箱"
+    ],
+    "domains": [
+      "thunderbird.net"
+    ]
+  },
+  {
+    "keywords": [
+      "foxmail"
+    ],
+    "domains": [
+      "foxmail.com"
+    ]
+  },
+  {
+    "keywords": [
+      "网易邮箱大师",
+      "mailmaster",
+      "netease mail"
+    ],
+    "domains": [
+      "dashi.163.com",
+      "mail.163.com"
+    ]
+  },
+  {
+    "keywords": [
+      "chrome",
+      "谷歌浏览器",
+      "google chrome"
+    ],
+    "domains": [
+      "google.com"
+    ]
+  },
+  {
+    "keywords": [
+      "edge",
+      "microsoft edge"
+    ],
+    "domains": [
+      "microsoft.com"
+    ]
+  },
+  {
+    "keywords": [
+      "firefox",
+      "火狐",
+      "火狐浏览器"
+    ],
+    "domains": [
+      "mozilla.org",
+      "firefox.com"
+    ]
+  },
+  {
+    "keywords": [
+      "brave",
+      "brave浏览器"
+    ],
+    "domains": [
+      "brave.com"
+    ]
+  },
+  {
+    "keywords": [
+      "vivaldi"
+    ],
+    "domains": [
+      "vivaldi.com"
+    ]
+  },
+  {
+    "keywords": [
+      "opera",
+      "欧朋"
+    ],
+    "domains": [
+      "opera.com"
+    ]
+  },
+  {
+    "keywords": [
+      "arc浏览器",
+      "arc browser"
+    ],
+    "domains": [
+      "arc.net"
+    ]
+  },
+  {
+    "keywords": [
+      "zen browser",
+      "zen浏览器"
+    ],
+    "domains": [
+      "zen-browser.app"
+    ],
+    "repos": [
+      "github.com/zen-browser/desktop"
+    ]
+  },
+  {
+    "keywords": [
+      "tor browser",
+      "洋葱浏览器"
+    ],
+    "domains": [
+      "torproject.org"
+    ]
+  },
+  {
+    "keywords": [
+      "cent browser",
+      "百分浏览器"
+    ],
+    "domains": [
+      "centbrowser.com",
+      "centbrowser.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "夸克",
+      "夸克浏览器",
+      "夸克网盘",
+      "quark"
+    ],
+    "domains": [
+      "quark.cn",
+      "pan.quark.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "360安全浏览器",
+      "360极速浏览器",
+      "360安全卫士",
+      "360 browser",
+      "360 safe",
+      "360 total security"
+    ],
+    "domains": [
+      "360.cn",
+      "se.360.cn",
+      "browser.360.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "wps",
+      "wps office"
+    ],
+    "domains": [
+      "wps.cn",
+      "wps.com"
+    ]
+  },
+  {
+    "keywords": [
+      "libreoffice"
+    ],
+    "domains": [
+      "libreoffice.org"
+    ]
+  },
+  {
+    "keywords": [
+      "onlyoffice"
+    ],
+    "domains": [
+      "onlyoffice.com"
+    ]
+  },
+  {
+    "keywords": [
+      "office",
+      "microsoft 365",
+      "word",
+      "excel",
+      "powerpoint"
+    ],
+    "domains": [
+      "office.com",
+      "microsoft.com"
+    ]
+  },
+  {
+    "keywords": [
+      "adobe",
+      "photoshop",
+      "premiere",
+      "after effects",
+      "illustrator",
+      "acrobat",
+      "lightroom"
+    ],
+    "domains": [
+      "adobe.com"
+    ]
+  },
+  {
+    "keywords": [
+      "foxit",
+      "福昕",
+      "福昕pdf",
+      "福昕阅读器"
+    ],
+    "domains": [
+      "foxitsoftware.cn",
+      "foxit.com"
+    ]
+  },
+  {
+    "keywords": [
+      "sumatrapdf",
+      "sumatra pdf"
+    ],
+    "domains": [
+      "sumatrapdfreader.org"
+    ]
+  },
+  {
+    "keywords": [
+      "pdf24"
+    ],
+    "domains": [
+      "tools.pdf24.org",
+      "pdf24.org"
+    ]
+  },
+  {
+    "keywords": [
+      "calibre"
+    ],
+    "domains": [
+      "calibre-ebook.com"
+    ]
+  },
+  {
+    "keywords": [
+      "xmind",
+      "思维导图"
+    ],
+    "domains": [
+      "xmind.cn",
+      "xmind.app",
+      "xmind.com"
+    ]
+  },
+  {
+    "keywords": [
+      "draw.io",
+      "drawio",
+      "diagrams.net"
+    ],
+    "domains": [
+      "drawio.com",
+      "diagrams.net"
+    ],
+    "repos": [
+      "github.com/jgraph/drawio-desktop"
+    ]
+  },
+  {
+    "keywords": [
+      "typora"
+    ],
+    "domains": [
+      "typora.io",
+      "typoraio.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "obsidian"
+    ],
+    "domains": [
+      "obsidian.md"
+    ]
+  },
+  {
+    "keywords": [
+      "notion"
+    ],
+    "domains": [
+      "notion.so",
+      "notion.com"
+    ]
+  },
+  {
+    "keywords": [
+      "logseq"
+    ],
+    "domains": [
+      "logseq.com"
+    ],
+    "repos": [
+      "github.com/logseq/logseq"
+    ]
+  },
+  {
+    "keywords": [
+      "思源笔记",
+      "siyuan"
+    ],
+    "domains": [
+      "b3log.org"
+    ],
+    "repos": [
+      "github.com/siyuan-note/siyuan"
+    ]
+  },
+  {
+    "keywords": [
+      "joplin"
+    ],
+    "domains": [
+      "joplinapp.org"
+    ]
+  },
+  {
+    "keywords": [
+      "印象笔记",
+      "evernote"
+    ],
+    "domains": [
+      "yinxiang.com",
+      "evernote.com"
+    ]
+  },
+  {
+    "keywords": [
+      "有道云笔记",
+      "youdao note",
+      "youdaonote"
+    ],
+    "domains": [
+      "note.youdao.com"
+    ]
+  },
+  {
+    "keywords": [
+      "flomo",
+      "浮墨笔记"
+    ],
+    "domains": [
+      "flomoapp.com"
+    ]
+  },
+  {
+    "keywords": [
+      "zotero"
+    ],
+    "domains": [
+      "zotero.org"
+    ]
+  },
+  {
+    "keywords": [
+      "anki"
+    ],
+    "domains": [
+      "apps.ankiweb.net",
+      "ankiweb.net"
+    ]
+  },
+  {
+    "keywords": [
+      "滴答清单",
+      "ticktick"
+    ],
+    "domains": [
+      "dida365.com",
+      "ticktick.com"
+    ]
+  },
+  {
+    "keywords": [
+      "obs",
+      "obs studio"
+    ],
+    "domains": [
+      "obsproject.com"
+    ],
+    "repos": [
+      "github.com/obsproject/obs-studio"
+    ]
+  },
+  {
+    "keywords": [
+      "potplayer"
+    ],
+    "domains": [
+      "potplayer.daum.net",
+      "potplayer.tv"
+    ]
+  },
+  {
+    "keywords": [
+      "vlc",
+      "vlc media player"
+    ],
+    "domains": [
+      "videolan.org"
+    ]
+  },
+  {
+    "keywords": [
+      "mpv"
+    ],
+    "domains": [
+      "mpv.io"
+    ],
+    "repos": [
+      "github.com/mpv-player/mpv"
+    ]
+  },
+  {
+    "keywords": [
+      "iina"
+    ],
+    "domains": [
+      "iina.io"
+    ],
+    "repos": [
+      "github.com/iina/iina"
+    ]
+  },
+  {
+    "keywords": [
+      "mpc-hc",
+      "mpc-be"
+    ],
+    "domains": [],
+    "repos": [
+      "github.com/clsid2/mpc-hc",
+      "sourceforge.net/projects/mpcbe"
+    ]
+  },
+  {
+    "keywords": [
+      "kodi"
+    ],
+    "domains": [
+      "kodi.tv"
+    ]
+  },
+  {
+    "keywords": [
+      "jellyfin"
+    ],
+    "domains": [
+      "jellyfin.org"
+    ],
+    "repos": [
+      "github.com/jellyfin/jellyfin"
+    ]
+  },
+  {
+    "keywords": [
+      "plex"
+    ],
+    "domains": [
+      "plex.tv"
+    ]
+  },
+  {
+    "keywords": [
+      "emby"
+    ],
+    "domains": [
+      "emby.media"
+    ]
+  },
+  {
+    "keywords": [
+      "剪映",
+      "capcut"
+    ],
+    "domains": [
+      "capcut.cn",
+      "capcut.com"
+    ]
+  },
+  {
+    "keywords": [
+      "davinci",
+      "达芬奇"
+    ],
+    "domains": [
+      "blackmagicdesign.com"
+    ]
+  },
+  {
+    "keywords": [
+      "shotcut"
+    ],
+    "domains": [
+      "shotcut.org"
+    ]
+  },
+  {
+    "keywords": [
+      "kdenlive"
+    ],
+    "domains": [
+      "kdenlive.org"
+    ]
+  },
+  {
+    "keywords": [
+      "openshot"
+    ],
+    "domains": [
+      "openshot.org"
+    ]
+  },
+  {
+    "keywords": [
+      "handbrake"
+    ],
+    "domains": [
+      "handbrake.fr"
+    ]
+  },
+  {
+    "keywords": [
+      "ffmpeg"
+    ],
+    "domains": [
+      "ffmpeg.org"
+    ]
+  },
+  {
+    "keywords": [
+      "format factory",
+      "格式工厂"
+    ],
+    "domains": [
+      "pcfreetime.com"
+    ]
+  },
+  {
+    "keywords": [
+      "audacity"
+    ],
+    "domains": [
+      "audacityteam.org"
+    ]
+  },
+  {
+    "keywords": [
+      "foobar2000"
+    ],
+    "domains": [
+      "foobar2000.org"
+    ]
+  },
+  {
+    "keywords": [
+      "musicbee"
+    ],
+    "domains": [
+      "getmusicbee.com"
+    ]
+  },
+  {
+    "keywords": [
+      "spotify"
+    ],
+    "domains": [
+      "spotify.com"
+    ]
+  },
+  {
+    "keywords": [
+      "网易云音乐",
+      "netease music",
+      "netease cloud music"
+    ],
+    "domains": [
+      "music.163.com"
+    ]
+  },
+  {
+    "keywords": [
+      "qq音乐",
+      "qq music",
+      "qqmusic"
+    ],
+    "domains": [
+      "y.qq.com"
+    ]
+  },
+  {
+    "keywords": [
+      "酷狗",
+      "酷狗音乐",
+      "kugou"
+    ],
+    "domains": [
+      "kugou.com"
+    ]
+  },
+  {
+    "keywords": [
+      "酷我",
+      "酷我音乐",
+      "kuwo"
+    ],
+    "domains": [
+      "kuwo.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "哔哩哔哩",
+      "b站客户端",
+      "bilibili"
+    ],
+    "domains": [
+      "app.bilibili.com",
+      "bilibili.com"
+    ]
+  },
+  {
+    "keywords": [
+      "爱奇艺",
+      "iqiyi"
+    ],
+    "domains": [
+      "iqiyi.com"
+    ]
+  },
+  {
+    "keywords": [
+      "腾讯视频",
+      "tencent video",
+      "wetv"
+    ],
+    "domains": [
+      "v.qq.com"
+    ]
+  },
+  {
+    "keywords": [
+      "优酷",
+      "youku"
+    ],
+    "domains": [
+      "youku.com"
+    ]
+  },
+  {
+    "keywords": [
+      "抖音",
+      "douyin"
+    ],
+    "domains": [
+      "douyin.com"
+    ]
+  },
+  {
+    "keywords": [
+      "blender"
+    ],
+    "domains": [
+      "blender.org"
+    ]
+  },
+  {
+    "keywords": [
+      "gimp"
+    ],
+    "domains": [
+      "gimp.org"
+    ]
+  },
+  {
+    "keywords": [
+      "krita"
+    ],
+    "domains": [
+      "krita.org"
+    ]
+  },
+  {
+    "keywords": [
+      "inkscape"
+    ],
+    "domains": [
+      "inkscape.org"
+    ]
+  },
+  {
+    "keywords": [
+      "figma"
+    ],
+    "domains": [
+      "figma.com"
+    ]
+  },
+  {
+    "keywords": [
+      "canva",
+      "可画"
+    ],
+    "domains": [
+      "canva.cn",
+      "canva.com"
+    ]
+  },
+  {
+    "keywords": [
+      "pixso"
+    ],
+    "domains": [
+      "pixso.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "mastergo",
+      "莫高设计"
+    ],
+    "domains": [
+      "mastergo.com"
+    ]
+  },
+  {
+    "keywords": [
+      "paint.net"
+    ],
+    "domains": [
+      "getpaint.net"
+    ]
+  },
+  {
+    "keywords": [
+      "irfanview"
+    ],
+    "domains": [
+      "irfanview.com"
+    ]
+  },
+  {
+    "keywords": [
+      "xnview"
+    ],
+    "domains": [
+      "xnview.com"
+    ]
+  },
+  {
+    "keywords": [
+      "imageglass"
+    ],
+    "domains": [
+      "imageglass.org"
+    ]
+  },
+  {
+    "keywords": [
+      "eagle",
+      "eagle素材"
+    ],
+    "domains": [
+      "eagle.cool",
+      "cn.eagle.cool"
+    ]
+  },
+  {
+    "keywords": [
+      "snipaste"
+    ],
+    "domains": [
+      "snipaste.com"
+    ]
+  },
+  {
+    "keywords": [
+      "pixpin"
+    ],
+    "domains": [
+      "pixpin.cn",
+      "pixpinapp.com"
+    ]
+  },
+  {
+    "keywords": [
+      "sharex"
+    ],
+    "domains": [
+      "getsharex.com"
+    ],
+    "repos": [
+      "github.com/sharex/sharex"
+    ]
+  },
+  {
+    "keywords": [
+      "flameshot",
+      "火焰截图"
+    ],
+    "domains": [
+      "flameshot.org"
+    ],
+    "repos": [
+      "github.com/flameshot-org/flameshot"
+    ]
+  },
+  {
+    "keywords": [
+      "screentogif"
+    ],
+    "domains": [
+      "screentogif.com"
+    ],
+    "repos": [
+      "github.com/nickemanarin/screentogif"
+    ]
+  },
+  {
+    "keywords": [
+      "autocad",
+      "autodesk",
+      "3ds max",
+      "maya",
+      "revit"
+    ],
+    "domains": [
+      "autodesk.com",
+      "autodesk.com.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "sketchup",
+      "草图大师"
+    ],
+    "domains": [
+      "sketchup.com"
+    ]
+  },
+  {
+    "keywords": [
+      "freecad"
+    ],
+    "domains": [
+      "freecad.org"
+    ]
+  },
+  {
+    "keywords": [
+      "solidworks"
+    ],
+    "domains": [
+      "solidworks.com"
+    ]
+  },
+  {
+    "keywords": [
+      "unity",
+      "unity hub"
+    ],
+    "domains": [
+      "unity.com",
+      "unity.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "unreal",
+      "虚幻引擎"
+    ],
+    "domains": [
+      "unrealengine.com"
+    ]
+  },
+  {
+    "keywords": [
+      "godot"
+    ],
+    "domains": [
+      "godotengine.org"
+    ]
+  },
+  {
+    "keywords": [
+      "vscode",
+      "vs code",
+      "visual studio code"
+    ],
+    "domains": [
+      "code.visualstudio.com"
+    ]
+  },
+  {
+    "keywords": [
+      "visual studio"
+    ],
+    "domains": [
+      "visualstudio.microsoft.com"
+    ]
+  },
+  {
+    "keywords": [
+      "cursor"
+    ],
+    "domains": [
+      "cursor.com"
+    ]
+  },
+  {
+    "keywords": [
+      "windsurf"
+    ],
+    "domains": [
+      "windsurf.com",
+      "codeium.com"
+    ]
+  },
+  {
+    "keywords": [
+      "trae"
+    ],
+    "domains": [
+      "trae.ai",
+      "trae.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "zed"
+    ],
+    "domains": [
+      "zed.dev"
+    ],
+    "repos": [
+      "github.com/zed-industries/zed"
+    ]
+  },
+  {
+    "keywords": [
+      "sublime",
+      "sublime text"
+    ],
+    "domains": [
+      "sublimetext.com"
+    ]
+  },
+  {
+    "keywords": [
+      "notepad++",
+      "notepad plus"
+    ],
+    "domains": [
+      "notepad-plus-plus.org"
+    ],
+    "repos": [
+      "github.com/notepad-plus-plus/notepad-plus-plus"
+    ]
+  },
+  {
+    "keywords": [
+      "notepad--"
+    ],
+    "domains": [],
+    "repos": [
+      "gitee.com/cxasm/notepad--",
+      "github.com/cxasm/notepad--"
+    ]
+  },
+  {
+    "keywords": [
+      "jetbrains",
+      "idea",
+      "intellij",
+      "pycharm",
+      "webstorm",
+      "goland",
+      "clion",
+      "datagrip",
+      "rider",
+      "phpstorm",
+      "toolbox"
+    ],
+    "domains": [
+      "jetbrains.com"
+    ]
+  },
+  {
+    "keywords": [
+      "android studio"
+    ],
+    "domains": [
+      "developer.android.com",
+      "developer.android.google.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "eclipse"
+    ],
+    "domains": [
+      "eclipse.org"
+    ]
+  },
+  {
+    "keywords": [
+      "neovim",
+      "nvim"
+    ],
+    "domains": [
+      "neovim.io"
+    ],
+    "repos": [
+      "github.com/neovim/neovim"
+    ]
+  },
+  {
+    "keywords": [
+      "vim"
+    ],
+    "domains": [
+      "vim.org"
+    ]
+  },
+  {
+    "keywords": [
+      "hbuilderx",
+      "hbuilder"
+    ],
+    "domains": [
+      "dcloud.io"
+    ]
+  },
+  {
+    "keywords": [
+      "微信开发者工具",
+      "wechat devtools",
+      "weixin devtools"
+    ],
+    "domains": [
+      "developers.weixin.qq.com"
+    ]
+  },
+  {
+    "keywords": [
+      "git",
+      "git bash"
+    ],
+    "domains": [
+      "git-scm.com"
+    ]
+  },
+  {
+    "keywords": [
+      "github desktop"
+    ],
+    "domains": [
+      "desktop.github.com",
+      "github.com"
+    ]
+  },
+  {
+    "keywords": [
+      "tortoisegit"
+    ],
+    "domains": [
+      "tortoisegit.org"
+    ]
+  },
+  {
+    "keywords": [
+      "tortoisesvn",
+      "svn"
+    ],
+    "domains": [
+      "tortoisesvn.net"
+    ]
+  },
+  {
+    "keywords": [
+      "sourcetree"
+    ],
+    "domains": [
+      "sourcetreeapp.com"
+    ]
+  },
+  {
+    "keywords": [
+      "fork git"
+    ],
+    "domains": [
+      "git-fork.com"
+    ]
+  },
+  {
+    "keywords": [
+      "python"
+    ],
+    "domains": [
+      "python.org"
+    ]
+  },
+  {
+    "keywords": [
+      "anaconda",
+      "miniconda",
+      "conda"
+    ],
+    "domains": [
+      "anaconda.com",
+      "docs.conda.io"
+    ]
+  },
+  {
+    "keywords": [
+      "uv",
+      "astral uv"
+    ],
+    "domains": [
+      "docs.astral.sh"
+    ],
+    "repos": [
+      "github.com/astral-sh/uv"
+    ]
+  },
+  {
+    "keywords": [
+      "nodejs",
+      "node.js",
+      "node"
+    ],
+    "domains": [
+      "nodejs.org"
+    ]
+  },
+  {
+    "keywords": [
+      "bun"
+    ],
+    "domains": [
+      "bun.sh"
+    ]
+  },
+  {
+    "keywords": [
+      "deno"
+    ],
+    "domains": [
+      "deno.com",
+      "deno.land"
+    ]
+  },
+  {
+    "keywords": [
+      "pnpm"
+    ],
+    "domains": [
+      "pnpm.io"
+    ]
+  },
+  {
+    "keywords": [
+      "nvm",
+      "nvm-windows"
+    ],
+    "domains": [],
+    "repos": [
+      "github.com/coreybutler/nvm-windows",
+      "github.com/nvm-sh/nvm"
+    ]
+  },
+  {
+    "keywords": [
+      "golang",
+      "go语言"
+    ],
+    "domains": [
+      "go.dev",
+      "golang.org"
+    ]
+  },
+  {
+    "keywords": [
+      "rust",
+      "rustup",
+      "cargo"
+    ],
+    "domains": [
+      "rust-lang.org"
+    ]
+  },
+  {
+    "keywords": [
+      "java",
+      "jdk",
+      "openjdk"
+    ],
+    "domains": [
+      "oracle.com",
+      "adoptium.net",
+      "openjdk.org"
+    ]
+  },
+  {
+    "keywords": [
+      "maven"
+    ],
+    "domains": [
+      "maven.apache.org"
+    ]
+  },
+  {
+    "keywords": [
+      "gradle"
+    ],
+    "domains": [
+      "gradle.org"
+    ]
+  },
+  {
+    "keywords": [
+      "cmake"
+    ],
+    "domains": [
+      "cmake.org"
+    ]
+  },
+  {
+    "keywords": [
+      "mingw",
+      "msys2"
+    ],
+    "domains": [
+      "msys2.org",
+      "winlibs.com"
+    ]
+  },
+  {
+    "keywords": [
+      "flutter"
+    ],
+    "domains": [
+      "flutter.dev"
+    ]
+  },
+  {
+    "keywords": [
+      "dotnet",
+      ".net"
+    ],
+    "domains": [
+      "dotnet.microsoft.com"
+    ]
+  },
+  {
+    "keywords": [
+      "docker",
+      "docker desktop"
+    ],
+    "domains": [
+      "docker.com"
+    ]
+  },
+  {
+    "keywords": [
+      "podman"
+    ],
+    "domains": [
+      "podman.io",
+      "podman-desktop.io"
+    ]
+  },
+  {
+    "keywords": [
+      "ollama"
+    ],
+    "domains": [
+      "ollama.com"
+    ],
+    "repos": [
+      "github.com/ollama/ollama"
+    ]
+  },
+  {
+    "keywords": [
+      "lm studio",
+      "lmstudio"
+    ],
+    "domains": [
+      "lmstudio.ai"
+    ]
+  },
+  {
+    "keywords": [
+      "cherry studio",
+      "cherrystudio"
+    ],
+    "domains": [
+      "cherry-ai.com"
+    ],
+    "repos": [
+      "github.com/cherryhq/cherry-studio"
+    ]
+  },
+  {
+    "keywords": [
+      "chatbox"
+    ],
+    "domains": [
+      "chatboxai.app"
+    ],
+    "repos": [
+      "github.com/bin-huang/chatbox"
+    ]
+  },
+  {
+    "keywords": [
+      "comfyui"
+    ],
+    "domains": [
+      "comfy.org"
+    ],
+    "repos": [
+      "github.com/comfyanonymous/comfyui"
+    ]
+  },
+  {
+    "keywords": [
+      "postman"
+    ],
+    "domains": [
+      "postman.com"
+    ]
+  },
+  {
+    "keywords": [
+      "apifox"
+    ],
+    "domains": [
+      "apifox.com",
+      "apifox.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "insomnia"
+    ],
+    "domains": [
+      "insomnia.rest"
+    ]
+  },
+  {
+    "keywords": [
+      "bruno"
+    ],
+    "domains": [
+      "usebruno.com"
+    ],
+    "repos": [
+      "github.com/usebruno/bruno"
+    ]
+  },
+  {
+    "keywords": [
+      "hoppscotch"
+    ],
+    "domains": [
+      "hoppscotch.io"
+    ]
+  },
+  {
+    "keywords": [
+      "navicat"
+    ],
+    "domains": [
+      "navicat.com.cn",
+      "navicat.com"
+    ]
+  },
+  {
+    "keywords": [
+      "dbeaver"
+    ],
+    "domains": [
+      "dbeaver.io"
+    ]
+  },
+  {
+    "keywords": [
+      "heidisql"
+    ],
+    "domains": [
+      "heidisql.com"
+    ]
+  },
+  {
+    "keywords": [
+      "mysql"
+    ],
+    "domains": [
+      "mysql.com",
+      "dev.mysql.com"
+    ]
+  },
+  {
+    "keywords": [
+      "postgresql",
+      "postgres"
+    ],
+    "domains": [
+      "postgresql.org"
+    ]
+  },
+  {
+    "keywords": [
+      "mongodb",
+      "mongo compass"
+    ],
+    "domains": [
+      "mongodb.com"
+    ]
+  },
+  {
+    "keywords": [
+      "redis",
+      "another redis"
+    ],
+    "domains": [
+      "redis.io"
+    ],
+    "repos": [
+      "github.com/qishibo/anotherredisdesktopmanager"
+    ]
+  },
+  {
+    "keywords": [
+      "sqlite",
+      "db browser for sqlite"
+    ],
+    "domains": [
+      "sqlite.org",
+      "sqlitebrowser.org"
+    ]
+  },
+  {
+    "keywords": [
+      "nginx"
+    ],
+    "domains": [
+      "nginx.org"
+    ]
+  },
+  {
+    "keywords": [
+      "wireshark"
+    ],
+    "domains": [
+      "wireshark.org"
+    ]
+  },
+  {
+    "keywords": [
+      "fiddler"
+    ],
+    "domains": [
+      "telerik.com"
+    ]
+  },
+  {
+    "keywords": [
+      "charles"
+    ],
+    "domains": [
+      "charlesproxy.com"
+    ]
+  },
+  {
+    "keywords": [
+      "reqable"
+    ],
+    "domains": [
+      "reqable.com"
+    ]
+  },
+  {
+    "keywords": [
+      "vmware"
+    ],
+    "domains": [
+      "vmware.com",
+      "broadcom.com"
+    ]
+  },
+  {
+    "keywords": [
+      "virtualbox"
+    ],
+    "domains": [
+      "virtualbox.org"
+    ]
+  },
+  {
+    "keywords": [
+      "qemu"
+    ],
+    "domains": [
+      "qemu.org"
+    ]
+  },
+  {
+    "keywords": [
+      "putty"
+    ],
+    "domains": [
+      "putty.org",
+      "chiark.greenend.org.uk"
+    ]
+  },
+  {
+    "keywords": [
+      "finalshell"
+    ],
+    "domains": [
+      "hostbuf.com"
+    ]
+  },
+  {
+    "keywords": [
+      "mobaxterm"
+    ],
+    "domains": [
+      "mobaxterm.mobatek.net"
+    ]
+  },
+  {
+    "keywords": [
+      "xshell",
+      "xftp"
+    ],
+    "domains": [
+      "netsarang.com"
+    ]
+  },
+  {
+    "keywords": [
+      "tabby"
+    ],
+    "domains": [
+      "tabby.sh"
+    ],
+    "repos": [
+      "github.com/eugeny/tabby"
+    ]
+  },
+  {
+    "keywords": [
+      "electerm"
+    ],
+    "domains": [
+      "electerm.html5beta.com"
+    ],
+    "repos": [
+      "github.com/electerm/electerm"
+    ]
+  },
+  {
+    "keywords": [
+      "termius"
+    ],
+    "domains": [
+      "termius.com"
+    ]
+  },
+  {
+    "keywords": [
+      "windterm"
+    ],
+    "domains": [],
+    "repos": [
+      "github.com/kingtoolbox/windterm"
+    ]
+  },
+  {
+    "keywords": [
+      "filezilla"
+    ],
+    "domains": [
+      "filezilla-project.org"
+    ]
+  },
+  {
+    "keywords": [
+      "winscp"
+    ],
+    "domains": [
+      "winscp.net"
+    ]
+  },
+  {
+    "keywords": [
+      "localsend"
+    ],
+    "domains": [
+      "localsend.org"
+    ],
+    "repos": [
+      "github.com/localsend/localsend"
+    ]
+  },
+  {
+    "keywords": [
+      "syncthing"
+    ],
+    "domains": [
+      "syncthing.net"
+    ]
+  },
+  {
+    "keywords": [
+      "tailscale"
+    ],
+    "domains": [
+      "tailscale.com"
+    ]
+  },
+  {
+    "keywords": [
+      "zerotier"
+    ],
+    "domains": [
+      "zerotier.com"
+    ]
+  },
+  {
+    "keywords": [
+      "wireguard"
+    ],
+    "domains": [
+      "wireguard.com"
+    ]
+  },
+  {
+    "keywords": [
+      "openvpn"
+    ],
+    "domains": [
+      "openvpn.net"
+    ]
+  },
+  {
+    "keywords": [
+      "clash verge"
+    ],
+    "domains": [
+      "clash-verge-rev.github.io"
+    ],
+    "repos": [
+      "github.com/clash-verge-rev/clash-verge-rev"
+    ]
+  },
+  {
+    "keywords": [
+      "v2rayn"
+    ],
+    "domains": [],
+    "repos": [
+      "github.com/2dust/v2rayn"
+    ]
+  },
+  {
+    "keywords": [
+      "mihomo party",
+      "clash party"
+    ],
+    "domains": [
+      "mihomo.party"
+    ],
+    "repos": [
+      "github.com/mihomo-party-org/mihomo-party"
+    ]
+  },
+  {
+    "keywords": [
+      "flclash"
+    ],
+    "domains": [],
+    "repos": [
+      "github.com/chen08209/flclash"
+    ]
+  },
+  {
+    "keywords": [
+      "向日葵",
+      "贝锐向日葵",
+      "sunlogin",
+      "oray"
+    ],
+    "domains": [
+      "sunlogin.oray.com",
+      "oray.com"
+    ]
+  },
+  {
+    "keywords": [
+      "todesk"
+    ],
+    "domains": [
+      "todesk.com"
+    ]
+  },
+  {
+    "keywords": [
+      "rustdesk"
+    ],
+    "domains": [
+      "rustdesk.com"
+    ],
+    "repos": [
+      "github.com/rustdesk/rustdesk"
+    ]
+  },
+  {
+    "keywords": [
+      "anydesk"
+    ],
+    "domains": [
+      "anydesk.com"
+    ]
+  },
+  {
+    "keywords": [
+      "teamviewer"
+    ],
+    "domains": [
+      "teamviewer.com"
+    ]
+  },
+  {
+    "keywords": [
+      "parsec"
+    ],
+    "domains": [
+      "parsec.app"
+    ]
+  },
+  {
+    "keywords": [
+      "moonlight"
+    ],
+    "domains": [
+      "moonlight-stream.org"
+    ]
+  },
+  {
+    "keywords": [
+      "sunshine"
+    ],
+    "domains": [
+      "app.lizardbyte.dev"
+    ],
+    "repos": [
+      "github.com/lizardbyte/sunshine"
+    ]
+  },
+  {
+    "keywords": [
+      "百度网盘",
+      "baidu netdisk",
+      "baidupan"
+    ],
+    "domains": [
+      "pan.baidu.com"
+    ]
+  },
+  {
+    "keywords": [
+      "阿里云盘",
+      "alipan",
+      "aliyundrive",
+      "alibaba cloud drive"
+    ],
+    "domains": [
+      "alipan.com",
+      "aliyundrive.com"
+    ]
+  },
+  {
+    "keywords": [
+      "115网盘",
+      "115 pan",
+      "115 cloud"
+    ],
+    "domains": [
+      "115.com"
+    ]
+  },
+  {
+    "keywords": [
+      "123云盘",
+      "123pan"
+    ],
+    "domains": [
+      "123pan.com"
+    ]
+  },
+  {
+    "keywords": [
+      "天翼云盘",
+      "tianyi cloud",
+      "cloud189"
+    ],
+    "domains": [
+      "cloud.189.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "中国移动云盘",
+      "和彩云",
+      "hecaiyun",
+      "chinamobile cloud"
+    ],
+    "domains": [
+      "yun.139.com"
+    ]
+  },
+  {
+    "keywords": [
+      "迅雷网盘",
+      "迅雷",
+      "thunder"
+    ],
+    "domains": [
+      "xunlei.com",
+      "pan.xunlei.com"
+    ]
+  },
+  {
+    "keywords": [
+      "onedrive"
+    ],
+    "domains": [
+      "onedrive.live.com",
+      "microsoft.com"
+    ]
+  },
+  {
+    "keywords": [
+      "dropbox"
+    ],
+    "domains": [
+      "dropbox.com"
+    ]
+  },
+  {
+    "keywords": [
+      "google drive"
+    ],
+    "domains": [
+      "drive.google.com",
+      "google.com"
+    ]
+  },
+  {
+    "keywords": [
+      "alist"
+    ],
+    "domains": [
+      "alist.nn.ci"
+    ],
+    "repos": [
+      "github.com/alist-org/alist"
+    ]
+  },
+  {
+    "keywords": [
+      "qbittorrent"
+    ],
+    "domains": [
+      "qbittorrent.org"
+    ],
+    "repos": [
+      "github.com/qbittorrent/qbittorrent"
+    ]
+  },
+  {
+    "keywords": [
+      "transmission"
+    ],
+    "domains": [
+      "transmissionbt.com"
+    ]
+  },
+  {
+    "keywords": [
+      "bitcomet",
+      "比特彗星"
+    ],
+    "domains": [
+      "bitcomet.com"
+    ]
+  },
+  {
+    "keywords": [
+      "motrix"
+    ],
+    "domains": [
+      "motrix.app"
+    ],
+    "repos": [
+      "github.com/agalwood/motrix"
+    ]
+  },
+  {
+    "keywords": [
+      "ndm",
+      "neat download manager"
+    ],
+    "domains": [
+      "neatdownloadmanager.com"
+    ]
+  },
+  {
+    "keywords": [
+      "fdm",
+      "free download manager"
+    ],
+    "domains": [
+      "freedownloadmanager.org"
+    ]
+  },
+  {
+    "keywords": [
+      "idm",
+      "internet download manager"
+    ],
+    "domains": [
+      "internetdownloadmanager.com"
+    ]
+  },
+  {
+    "keywords": [
+      "aria2"
+    ],
+    "domains": [
+      "aria2.github.io"
+    ],
+    "repos": [
+      "github.com/aria2/aria2"
+    ]
+  },
+  {
+    "keywords": [
+      "yt-dlp"
+    ],
+    "domains": [],
+    "repos": [
+      "github.com/yt-dlp/yt-dlp"
+    ]
+  },
+  {
+    "keywords": [
+      "everything",
+      "voidtools"
+    ],
+    "domains": [
+      "voidtools.com"
+    ]
+  },
+  {
+    "keywords": [
+      "listary"
+    ],
+    "domains": [
+      "listary.com"
+    ]
+  },
+  {
+    "keywords": [
+      "utools"
+    ],
+    "domains": [
+      "u.tools"
+    ]
+  },
+  {
+    "keywords": [
+      "raycast"
+    ],
+    "domains": [
+      "raycast.com"
+    ]
+  },
+  {
+    "keywords": [
+      "powertoys"
+    ],
+    "domains": [
+      "learn.microsoft.com"
+    ],
+    "repos": [
+      "github.com/microsoft/powertoys"
+    ]
+  },
+  {
+    "keywords": [
+      "quicker"
+    ],
+    "domains": [
+      "getquicker.net"
+    ]
+  },
+  {
+    "keywords": [
+      "autohotkey",
+      "ahk"
+    ],
+    "domains": [
+      "autohotkey.com"
+    ]
+  },
+  {
+    "keywords": [
+      "ditto"
+    ],
+    "domains": [
+      "ditto-cp.sourceforge.io"
+    ],
+    "repos": [
+      "github.com/sabrogden/ditto"
+    ]
+  },
+  {
+    "keywords": [
+      "ecopaste"
+    ],
+    "domains": [],
+    "repos": [
+      "github.com/ecopastehub/ecopaste"
+    ]
+  },
+  {
+    "keywords": [
+      "quicklook"
+    ],
+    "domains": [],
+    "repos": [
+      "github.com/ql-win/quicklook"
+    ]
+  },
+  {
+    "keywords": [
+      "translucenttb"
+    ],
+    "domains": [],
+    "repos": [
+      "github.com/translucenttb/translucenttb"
+    ]
+  },
+  {
+    "keywords": [
+      "startallback"
+    ],
+    "domains": [
+      "startallback.com"
+    ]
+  },
+  {
+    "keywords": [
+      "f.lux",
+      "flux"
+    ],
+    "domains": [
+      "justgetflux.com"
+    ]
+  },
+  {
+    "keywords": [
+      "rufus"
+    ],
+    "domains": [
+      "rufus.ie"
+    ],
+    "repos": [
+      "github.com/pbatard/rufus"
+    ]
+  },
+  {
+    "keywords": [
+      "ventoy"
+    ],
+    "domains": [
+      "ventoy.net"
+    ],
+    "repos": [
+      "github.com/ventoy/ventoy"
+    ]
+  },
+  {
+    "keywords": [
+      "balenaetcher",
+      "etcher"
+    ],
+    "domains": [
+      "etcher.balena.io",
+      "balena.io"
+    ]
+  },
+  {
+    "keywords": [
+      "微pe",
+      "wepe"
+    ],
+    "domains": [
+      "wepe.com.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "diskgenius"
+    ],
+    "domains": [
+      "diskgenius.cn",
+      "diskgenius.com"
+    ]
+  },
+  {
+    "keywords": [
+      "dism++"
+    ],
+    "domains": [
+      "chuyu.me"
+    ],
+    "repos": [
+      "github.com/chuyu-team/dism-multi-language"
+    ]
+  },
+  {
+    "keywords": [
+      "geek uninstaller",
+      "geek卸载"
+    ],
+    "domains": [
+      "geekuninstaller.com"
+    ]
+  },
+  {
+    "keywords": [
+      "hibi uninstaller",
+      "hibit"
+    ],
+    "domains": [
+      "hibitsoft.ir"
+    ]
+  },
+  {
+    "keywords": [
+      "bcuninstaller",
+      "bulk crap uninstaller"
+    ],
+    "domains": [
+      "bcuninstaller.com"
+    ]
+  },
+  {
+    "keywords": [
+      "revo uninstaller"
+    ],
+    "domains": [
+      "revouninstaller.com"
+    ]
+  },
+  {
+    "keywords": [
+      "wiztree"
+    ],
+    "domains": [
+      "diskanalyzer.com"
+    ]
+  },
+  {
+    "keywords": [
+      "spacesniffer"
+    ],
+    "domains": [
+      "uderzo.it"
+    ]
+  },
+  {
+    "keywords": [
+      "treesize"
+    ],
+    "domains": [
+      "jam-software.com"
+    ]
+  },
+  {
+    "keywords": [
+      "ccleaner"
+    ],
+    "domains": [
+      "ccleaner.com"
+    ]
+  },
+  {
+    "keywords": [
+      "bleachbit"
+    ],
+    "domains": [
+      "bleachbit.org"
+    ]
+  },
+  {
+    "keywords": [
+      "cpu-z",
+      "cpuz"
+    ],
+    "domains": [
+      "cpuid.com"
+    ]
+  },
+  {
+    "keywords": [
+      "gpu-z",
+      "gpuz"
+    ],
+    "domains": [
+      "techpowerup.com"
+    ]
+  },
+  {
+    "keywords": [
+      "hwinfo",
+      "hwinfo64"
+    ],
+    "domains": [
+      "hwinfo.com"
+    ]
+  },
+  {
+    "keywords": [
+      "aida64"
+    ],
+    "domains": [
+      "aida64.com"
+    ]
+  },
+  {
+    "keywords": [
+      "crystaldiskinfo",
+      "crystaldiskmark"
+    ],
+    "domains": [
+      "crystalmark.info"
+    ]
+  },
+  {
+    "keywords": [
+      "图吧工具箱",
+      "tbtool",
+      "tuba toolbox"
+    ],
+    "domains": [
+      "tbtool.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "msi afterburner",
+      "微星小飞机"
+    ],
+    "domains": [
+      "msi.com"
+    ]
+  },
+  {
+    "keywords": [
+      "furmark",
+      "甜甜圈"
+    ],
+    "domains": [
+      "geeks3d.com"
+    ]
+  },
+  {
+    "keywords": [
+      "3dmark"
+    ],
+    "domains": [
+      "benchmarks.ul.com",
+      "store.steampowered.com"
+    ]
+  },
+  {
+    "keywords": [
+      "sysinternals",
+      "process explorer",
+      "autoruns"
+    ],
+    "domains": [
+      "learn.microsoft.com"
+    ]
+  },
+  {
+    "keywords": [
+      "nvidia",
+      "geforce",
+      "英伟达驱动"
+    ],
+    "domains": [
+      "nvidia.com",
+      "nvidia.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "amd",
+      "amd驱动",
+      "adrenalin"
+    ],
+    "domains": [
+      "amd.com"
+    ]
+  },
+  {
+    "keywords": [
+      "intel",
+      "英特尔驱动"
+    ],
+    "domains": [
+      "intel.com",
+      "intel.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "logitech",
+      "罗技驱动",
+      "g hub"
+    ],
+    "domains": [
+      "logitechg.com",
+      "logitech.com"
+    ]
+  },
+  {
+    "keywords": [
+      "razer",
+      "雷蛇驱动",
+      "雷云"
+    ],
+    "domains": [
+      "razer.com"
+    ]
+  },
+  {
+    "keywords": [
+      "火绒",
+      "火绒安全",
+      "huorong"
+    ],
+    "domains": [
+      "huorong.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "bitwarden"
+    ],
+    "domains": [
+      "bitwarden.com"
+    ]
+  },
+  {
+    "keywords": [
+      "keepass"
+    ],
+    "domains": [
+      "keepass.info"
+    ]
+  },
+  {
+    "keywords": [
+      "keepassxc"
+    ],
+    "domains": [
+      "keepassxc.org"
+    ]
+  },
+  {
+    "keywords": [
+      "1password"
+    ],
+    "domains": [
+      "1password.com"
+    ]
+  },
+  {
+    "keywords": [
+      "veracrypt"
+    ],
+    "domains": [
+      "veracrypt.fr"
+    ]
+  },
+  {
+    "keywords": [
+      "cryptomator"
+    ],
+    "domains": [
+      "cryptomator.org"
+    ]
+  },
+  {
+    "keywords": [
+      "malwarebytes"
+    ],
+    "domains": [
+      "malwarebytes.com"
+    ]
+  },
+  {
+    "keywords": [
+      "卡巴斯基",
+      "kaspersky"
+    ],
+    "domains": [
+      "kaspersky.com",
+      "kaspersky.com.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "搜狗输入法",
+      "sogou pinyin",
+      "sogou input"
+    ],
+    "domains": [
+      "shurufa.sogou.com",
+      "pinyin.sogou.com"
+    ]
+  },
+  {
+    "keywords": [
+      "微信输入法",
+      "wetype"
+    ],
+    "domains": [
+      "z.weixin.qq.com"
+    ]
+  },
+  {
+    "keywords": [
+      "小狼毫",
+      "rime",
+      "中州韵"
+    ],
+    "domains": [
+      "rime.im"
+    ]
+  },
+  {
+    "keywords": [
+      "讯飞输入法",
+      "iflytek input",
+      "xunfei input"
+    ],
+    "domains": [
+      "srf.xunfei.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "steam"
+    ],
+    "domains": [
+      "store.steampowered.com",
+      "steampowered.com"
+    ]
+  },
+  {
+    "keywords": [
+      "epic",
+      "epic games"
+    ],
+    "domains": [
+      "store.epicgames.com",
+      "epicgames.com"
+    ]
+  },
+  {
+    "keywords": [
+      "wegame"
+    ],
+    "domains": [
+      "wegame.com.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "战网",
+      "battle.net",
+      "暴雪"
+    ],
+    "domains": [
+      "battle.net",
+      "blizzard.com"
+    ]
+  },
+  {
+    "keywords": [
+      "ea app",
+      "origin"
+    ],
+    "domains": [
+      "ea.com"
+    ]
+  },
+  {
+    "keywords": [
+      "育碧",
+      "ubisoft connect"
+    ],
+    "domains": [
+      "ubisoft.com"
+    ]
+  },
+  {
+    "keywords": [
+      "gog",
+      "gog galaxy"
+    ],
+    "domains": [
+      "gog.com"
+    ]
+  },
+  {
+    "keywords": [
+      "watt toolkit",
+      "steam++"
+    ],
+    "domains": [
+      "steampp.net"
+    ],
+    "repos": [
+      "github.com/beyonddimension/steamtools"
+    ]
+  },
+  {
+    "keywords": [
+      "uu加速器",
+      "网易uu",
+      "uu booster",
+      "netease uu"
+    ],
+    "domains": [
+      "uu.163.com"
+    ]
+  },
+  {
+    "keywords": [
+      "雷神加速器",
+      "leigod"
+    ],
+    "domains": [
+      "leigod.com"
+    ]
+  },
+  {
+    "keywords": [
+      "pcl2",
+      "hmcl",
+      "minecraft"
+    ],
+    "domains": [
+      "minecraft.net",
+      "hmcl.huangyuhui.net"
+    ],
+    "repos": [
+      "github.com/hmcl-dev/hmcl"
+    ]
+  },
+  {
+    "keywords": [
+      "mumu模拟器",
+      "mumu player",
+      "mumuplayer"
+    ],
+    "domains": [
+      "mumu.163.com"
+    ]
+  },
+  {
+    "keywords": [
+      "雷电模拟器",
+      "ldplayer",
+      "leidian"
+    ],
+    "domains": [
+      "ldmnq.com"
+    ]
+  },
+  {
+    "keywords": [
+      "scrcpy"
+    ],
+    "domains": [],
+    "repos": [
+      "github.com/genymobile/scrcpy"
+    ]
+  },
+  {
+    "keywords": [
+      "永中office",
+      "永中",
+      "yozo office",
+      "yozosoft"
+    ],
+    "domains": [
+      "yozosoft.com"
+    ]
+  },
+  {
+    "keywords": [
+      "腾讯文档",
+      "tencent docs"
+    ],
+    "domains": [
+      "docs.qq.com"
+    ]
+  },
+  {
+    "keywords": [
+      "石墨文档",
+      "shimo"
+    ],
+    "domains": [
+      "shimo.im"
+    ]
+  },
+  {
+    "keywords": [
+      "语雀",
+      "yuque"
+    ],
+    "domains": [
+      "yuque.com"
+    ]
+  },
+  {
+    "keywords": [
+      "幕布",
+      "mubu"
+    ],
+    "domains": [
+      "mubu.com"
+    ]
+  },
+  {
+    "keywords": [
+      "processon"
+    ],
+    "domains": [
+      "processon.com"
+    ]
+  },
+  {
+    "keywords": [
+      "gitmind",
+      "思乎"
+    ],
+    "domains": [
+      "gitmind.cn",
+      "gitmind.com"
+    ]
+  },
+  {
+    "keywords": [
+      "亿图",
+      "亿图脑图",
+      "亿图图示",
+      "mindmaster",
+      "edraw",
+      "edrawmax"
+    ],
+    "domains": [
+      "edrawsoft.cn",
+      "edrawsoft.com"
+    ]
+  },
+  {
+    "keywords": [
+      "miro"
+    ],
+    "domains": [
+      "miro.com"
+    ]
+  },
+  {
+    "keywords": [
+      "boardmix",
+      "博思白板"
+    ],
+    "domains": [
+      "boardmix.cn",
+      "boardmix.com"
+    ]
+  },
+  {
+    "keywords": [
+      "affinity",
+      "affinity photo",
+      "affinity designer"
+    ],
+    "domains": [
+      "affinity.serif.com",
+      "affinity.studio"
+    ]
+  },
+  {
+    "keywords": [
+      "axure",
+      "axure rp"
+    ],
+    "domains": [
+      "axure.com"
+    ]
+  },
+  {
+    "keywords": [
+      "墨刀",
+      "modao"
+    ],
+    "domains": [
+      "modao.cc"
+    ]
+  },
+  {
+    "keywords": [
+      "蓝湖",
+      "lanhu"
+    ],
+    "domains": [
+      "lanhuapp.com"
+    ]
+  },
+  {
+    "keywords": [
+      "pdf-xchange",
+      "pdfxchange"
+    ],
+    "domains": [
+      "pdf-xchange.eu",
+      "tracker-software.com"
+    ]
+  },
+  {
+    "keywords": [
+      "pdfgear"
+    ],
+    "domains": [
+      "pdfgear.com"
+    ]
+  },
+  {
+    "keywords": [
+      "stirling-pdf",
+      "stirling pdf"
+    ],
+    "domains": [
+      "stirlingpdf.com"
+    ],
+    "repos": [
+      "github.com/stirling-tools/stirling-pdf"
+    ]
+  },
+  {
+    "keywords": [
+      "万兴pdf",
+      "pdfelement"
+    ],
+    "domains": [
+      "pdf.wondershare.cn",
+      "pdf.wondershare.com"
+    ]
+  },
+  {
+    "keywords": [
+      "nitro pdf"
+    ],
+    "domains": [
+      "gonitro.com"
+    ]
+  },
+  {
+    "keywords": [
+      "cajviewer",
+      "知网研学",
+      "知网caj"
+    ],
+    "domains": [
+      "cajviewer.cnki.net",
+      "cnki.net"
+    ]
+  },
+  {
+    "keywords": [
+      "endnote"
+    ],
+    "domains": [
+      "endnote.com"
+    ]
+  },
+  {
+    "keywords": [
+      "mendeley"
+    ],
+    "domains": [
+      "mendeley.com"
+    ]
+  },
+  {
+    "keywords": [
+      "noteexpress"
+    ],
+    "domains": [
+      "inoteexpress.com"
+    ]
+  },
+  {
+    "keywords": [
+      "overleaf"
+    ],
+    "domains": [
+      "overleaf.com"
+    ]
+  },
+  {
+    "keywords": [
+      "tex live",
+      "texlive"
+    ],
+    "domains": [
+      "tug.org"
+    ]
+  },
+  {
+    "keywords": [
+      "miktex"
+    ],
+    "domains": [
+      "miktex.org"
+    ]
+  },
+  {
+    "keywords": [
+      "texstudio"
+    ],
+    "domains": [
+      "texstudio.org"
+    ]
+  },
+  {
+    "keywords": [
+      "mathtype"
+    ],
+    "domains": [
+      "wiris.com",
+      "dessci.com"
+    ]
+  },
+  {
+    "keywords": [
+      "matlab"
+    ],
+    "domains": [
+      "mathworks.com",
+      "ww2.mathworks.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "originpro",
+      "originlab"
+    ],
+    "domains": [
+      "originlab.com"
+    ]
+  },
+  {
+    "keywords": [
+      "spss"
+    ],
+    "domains": [
+      "ibm.com"
+    ]
+  },
+  {
+    "keywords": [
+      "rstudio",
+      "posit",
+      "r语言"
+    ],
+    "domains": [
+      "posit.co",
+      "r-project.org"
+    ]
+  },
+  {
+    "keywords": [
+      "geogebra"
+    ],
+    "domains": [
+      "geogebra.org"
+    ]
+  },
+  {
+    "keywords": [
+      "mathematica",
+      "wolfram"
+    ],
+    "domains": [
+      "wolfram.com"
+    ]
+  },
+  {
+    "keywords": [
+      "deepl",
+      "deepl翻译"
+    ],
+    "domains": [
+      "deepl.com"
+    ]
+  },
+  {
+    "keywords": [
+      "有道词典",
+      "有道翻译",
+      "网易有道词典",
+      "youdao dict",
+      "youdao translate",
+      "youdao"
+    ],
+    "domains": [
+      "cidian.youdao.com",
+      "fanyi.youdao.com",
+      "youdao.com"
+    ]
+  },
+  {
+    "keywords": [
+      "bob翻译",
+      "bob translate"
+    ],
+    "domains": [
+      "bobtranslate.com"
+    ]
+  },
+  {
+    "keywords": [
+      "pot翻译",
+      "pot desktop"
+    ],
+    "domains": [
+      "pot-app.com"
+    ],
+    "repos": [
+      "github.com/pot-app/pot-desktop"
+    ]
+  },
+  {
+    "keywords": [
+      "沉浸式翻译",
+      "immersive translate"
+    ],
+    "domains": [
+      "immersivetranslate.com"
+    ]
+  },
+  {
+    "keywords": [
+      "grammarly"
+    ],
+    "domains": [
+      "grammarly.com"
+    ]
+  },
+  {
+    "keywords": [
+      "umi-ocr",
+      "umiocr"
+    ],
+    "domains": [],
+    "repos": [
+      "github.com/hiroi-sora/umi-ocr"
+    ]
+  },
+  {
+    "keywords": [
+      "todoist"
+    ],
+    "domains": [
+      "todoist.com"
+    ]
+  },
+  {
+    "keywords": [
+      "trello"
+    ],
+    "domains": [
+      "trello.com"
+    ]
+  },
+  {
+    "keywords": [
+      "jira",
+      "confluence",
+      "atlassian"
+    ],
+    "domains": [
+      "atlassian.com"
+    ]
+  },
+  {
+    "keywords": [
+      "linear"
+    ],
+    "domains": [
+      "linear.app"
+    ]
+  },
+  {
+    "keywords": [
+      "clickup"
+    ],
+    "domains": [
+      "clickup.com"
+    ]
+  },
+  {
+    "keywords": [
+      "asana"
+    ],
+    "domains": [
+      "asana.com"
+    ]
+  },
+  {
+    "keywords": [
+      "airtable"
+    ],
+    "domains": [
+      "airtable.com"
+    ]
+  },
+  {
+    "keywords": [
+      "appflowy"
+    ],
+    "domains": [
+      "appflowy.io"
+    ],
+    "repos": [
+      "github.com/appflowy-io/appflowy"
+    ]
+  },
+  {
+    "keywords": [
+      "affine"
+    ],
+    "domains": [
+      "affine.pro"
+    ],
+    "repos": [
+      "github.com/toeverything/affine"
+    ]
+  },
+  {
+    "keywords": [
+      "heptabase"
+    ],
+    "domains": [
+      "heptabase.com"
+    ]
+  },
+  {
+    "keywords": [
+      "craft"
+    ],
+    "domains": [
+      "craft.do"
+    ]
+  },
+  {
+    "keywords": [
+      "bear",
+      "熊掌记"
+    ],
+    "domains": [
+      "bear.app"
+    ]
+  },
+  {
+    "keywords": [
+      "goodnotes"
+    ],
+    "domains": [
+      "goodnotes.com"
+    ]
+  },
+  {
+    "keywords": [
+      "remnote"
+    ],
+    "domains": [
+      "remnote.com"
+    ]
+  },
+  {
+    "keywords": [
+      "onenote"
+    ],
+    "domains": [
+      "onenote.com",
+      "microsoft.com"
+    ]
+  },
+  {
+    "keywords": [
+      "outlook"
+    ],
+    "domains": [
+      "outlook.live.com",
+      "microsoft.com"
+    ]
+  },
+  {
+    "keywords": [
+      "spark mail",
+      "spark邮箱"
+    ],
+    "domains": [
+      "sparkmailapp.com"
+    ]
+  },
+  {
+    "keywords": [
+      "em client",
+      "emclient"
+    ],
+    "domains": [
+      "emclient.com"
+    ]
+  },
+  {
+    "keywords": [
+      "mailspring"
+    ],
+    "domains": [
+      "getmailspring.com"
+    ]
+  },
+  {
+    "keywords": [
+      "webex"
+    ],
+    "domains": [
+      "webex.com"
+    ]
+  },
+  {
+    "keywords": [
+      "welink",
+      "华为云会议"
+    ],
+    "domains": [
+      "huaweicloud.com"
+    ]
+  },
+  {
+    "keywords": [
+      "千牛",
+      "阿里旺旺",
+      "qianniu",
+      "aliwangwang"
+    ],
+    "domains": [
+      "qianniu.taobao.com",
+      "taobao.com"
+    ]
+  },
+  {
+    "keywords": [
+      "百度输入法",
+      "baidu input",
+      "baidu pinyin"
+    ],
+    "domains": [
+      "shurufa.baidu.com"
+    ]
+  },
+  {
+    "keywords": [
+      "power bi",
+      "powerbi"
+    ],
+    "domains": [
+      "powerbi.microsoft.com",
+      "microsoft.com"
+    ]
+  },
+  {
+    "keywords": [
+      "tableau"
+    ],
+    "domains": [
+      "tableau.com"
+    ]
+  },
+  {
+    "keywords": [
+      "visio"
+    ],
+    "domains": [
+      "microsoft.com"
+    ]
+  },
+  {
+    "keywords": [
+      "loom"
+    ],
+    "domains": [
+      "loom.com"
+    ]
+  },
+  {
+    "keywords": [
+      "calendly"
+    ],
+    "domains": [
+      "calendly.com"
+    ]
+  },
+  {
+    "keywords": [
+      "emacs"
+    ],
+    "domains": [
+      "gnu.org"
+    ]
+  },
+  {
+    "keywords": [
+      "helix",
+      "helix editor"
+    ],
+    "domains": [
+      "helix-editor.com"
+    ],
+    "repos": [
+      "github.com/helix-editor/helix"
+    ]
+  },
+  {
+    "keywords": [
+      "ultraedit"
+    ],
+    "domains": [
+      "ultraedit.com"
+    ]
+  },
+  {
+    "keywords": [
+      "editplus"
+    ],
+    "domains": [
+      "editplus.com"
+    ]
+  },
+  {
+    "keywords": [
+      "emeditor"
+    ],
+    "domains": [
+      "emeditor.com"
+    ]
+  },
+  {
+    "keywords": [
+      "beyond compare",
+      "bcompare"
+    ],
+    "domains": [
+      "scootersoftware.com"
+    ]
+  },
+  {
+    "keywords": [
+      "winmerge"
+    ],
+    "domains": [
+      "winmerge.org"
+    ]
+  },
+  {
+    "keywords": [
+      "meld"
+    ],
+    "domains": [
+      "meldmerge.org"
+    ]
+  },
+  {
+    "keywords": [
+      "dev-c++",
+      "devcpp"
+    ],
+    "domains": [
+      "embarcadero.com"
+    ],
+    "repos": [
+      "github.com/embarcadero/dev-cpp"
+    ]
+  },
+  {
+    "keywords": [
+      "codeblocks",
+      "code::blocks"
+    ],
+    "domains": [
+      "codeblocks.org"
+    ]
+  },
+  {
+    "keywords": [
+      "qt",
+      "qt creator"
+    ],
+    "domains": [
+      "qt.io"
+    ]
+  },
+  {
+    "keywords": [
+      "xcode"
+    ],
+    "domains": [
+      "developer.apple.com"
+    ]
+  },
+  {
+    "keywords": [
+      "deveco",
+      "deveco studio",
+      "鸿蒙开发"
+    ],
+    "domains": [
+      "developer.huawei.com"
+    ]
+  },
+  {
+    "keywords": [
+      "wezterm"
+    ],
+    "domains": [
+      "wezterm.org",
+      "wezfurlong.org"
+    ],
+    "repos": [
+      "github.com/wezterm/wezterm"
+    ]
+  },
+  {
+    "keywords": [
+      "alacritty"
+    ],
+    "domains": [
+      "alacritty.org"
+    ],
+    "repos": [
+      "github.com/alacritty/alacritty"
+    ]
+  },
+  {
+    "keywords": [
+      "warp",
+      "warp terminal"
+    ],
+    "domains": [
+      "warp.dev"
+    ]
+  },
+  {
+    "keywords": [
+      "iterm2",
+      "iterm"
+    ],
+    "domains": [
+      "iterm2.com"
+    ]
+  },
+  {
+    "keywords": [
+      "kitty terminal",
+      "kitty终端"
+    ],
+    "domains": [
+      "sw.kovidgoyal.net"
+    ],
+    "repos": [
+      "github.com/kovidgoyal/kitty"
+    ]
+  },
+  {
+    "keywords": [
+      "ghostty"
+    ],
+    "domains": [
+      "ghostty.org"
+    ],
+    "repos": [
+      "github.com/ghostty-org/ghostty"
+    ]
+  },
+  {
+    "keywords": [
+      "windows terminal"
+    ],
+    "domains": [
+      "apps.microsoft.com"
+    ],
+    "repos": [
+      "github.com/microsoft/terminal"
+    ]
+  },
+  {
+    "keywords": [
+      "hyper terminal"
+    ],
+    "domains": [
+      "hyper.is"
+    ]
+  },
+  {
+    "keywords": [
+      "securecrt"
+    ],
+    "domains": [
+      "vandyke.com"
+    ]
+  },
+  {
+    "keywords": [
+      "royal ts",
+      "royalts"
+    ],
+    "domains": [
+      "royalapps.com"
+    ]
+  },
+  {
+    "keywords": [
+      "smartgit"
+    ],
+    "domains": [
+      "syntevo.com"
+    ]
+  },
+  {
+    "keywords": [
+      "gitkraken"
+    ],
+    "domains": [
+      "gitkraken.com"
+    ]
+  },
+  {
+    "keywords": [
+      "lazygit"
+    ],
+    "domains": [],
+    "repos": [
+      "github.com/jesseduffield/lazygit"
+    ]
+  },
+  {
+    "keywords": [
+      "github cli",
+      "gh cli"
+    ],
+    "domains": [
+      "cli.github.com"
+    ],
+    "repos": [
+      "github.com/cli/cli"
+    ]
+  },
+  {
+    "keywords": [
+      "homebrew"
+    ],
+    "domains": [
+      "brew.sh"
+    ]
+  },
+  {
+    "keywords": [
+      "scoop"
+    ],
+    "domains": [
+      "scoop.sh"
+    ]
+  },
+  {
+    "keywords": [
+      "chocolatey"
+    ],
+    "domains": [
+      "chocolatey.org"
+    ]
+  },
+  {
+    "keywords": [
+      "winget"
+    ],
+    "domains": [
+      "learn.microsoft.com"
+    ],
+    "repos": [
+      "github.com/microsoft/winget-cli"
+    ]
+  },
+  {
+    "keywords": [
+      "fnm"
+    ],
+    "domains": [],
+    "repos": [
+      "github.com/schniz/fnm"
+    ]
+  },
+  {
+    "keywords": [
+      "volta"
+    ],
+    "domains": [
+      "volta.sh"
+    ]
+  },
+  {
+    "keywords": [
+      "yarn"
+    ],
+    "domains": [
+      "yarnpkg.com"
+    ]
+  },
+  {
+    "keywords": [
+      "poetry"
+    ],
+    "domains": [
+      "python-poetry.org"
+    ]
+  },
+  {
+    "keywords": [
+      "pdm"
+    ],
+    "domains": [
+      "pdm-project.org"
+    ]
+  },
+  {
+    "keywords": [
+      "pixi"
+    ],
+    "domains": [
+      "pixi.sh"
+    ]
+  },
+  {
+    "keywords": [
+      "jupyter",
+      "jupyterlab"
+    ],
+    "domains": [
+      "jupyter.org"
+    ]
+  },
+  {
+    "keywords": [
+      "spyder"
+    ],
+    "domains": [
+      "spyder-ide.org"
+    ]
+  },
+  {
+    "keywords": [
+      "php"
+    ],
+    "domains": [
+      "php.net"
+    ]
+  },
+  {
+    "keywords": [
+      "composer"
+    ],
+    "domains": [
+      "getcomposer.org"
+    ]
+  },
+  {
+    "keywords": [
+      "ruby"
+    ],
+    "domains": [
+      "ruby-lang.org"
+    ]
+  },
+  {
+    "keywords": [
+      "zig"
+    ],
+    "domains": [
+      "ziglang.org"
+    ]
+  },
+  {
+    "keywords": [
+      "elixir"
+    ],
+    "domains": [
+      "elixir-lang.org"
+    ]
+  },
+  {
+    "keywords": [
+      "erlang"
+    ],
+    "domains": [
+      "erlang.org"
+    ]
+  },
+  {
+    "keywords": [
+      "dart"
+    ],
+    "domains": [
+      "dart.dev"
+    ]
+  },
+  {
+    "keywords": [
+      "kotlin"
+    ],
+    "domains": [
+      "kotlinlang.org"
+    ]
+  },
+  {
+    "keywords": [
+      "swift"
+    ],
+    "domains": [
+      "swift.org"
+    ]
+  },
+  {
+    "keywords": [
+      "julia"
+    ],
+    "domains": [
+      "julialang.org"
+    ]
+  },
+  {
+    "keywords": [
+      "scala",
+      "sbt"
+    ],
+    "domains": [
+      "scala-lang.org",
+      "scala-sbt.org"
+    ]
+  },
+  {
+    "keywords": [
+      "llvm",
+      "clang"
+    ],
+    "domains": [
+      "llvm.org"
+    ]
+  },
+  {
+    "keywords": [
+      "bazel"
+    ],
+    "domains": [
+      "bazel.build"
+    ]
+  },
+  {
+    "keywords": [
+      "ninja build"
+    ],
+    "domains": [
+      "ninja-build.org"
+    ]
+  },
+  {
+    "keywords": [
+      "vcpkg"
+    ],
+    "domains": [
+      "vcpkg.io"
+    ],
+    "repos": [
+      "github.com/microsoft/vcpkg"
+    ]
+  },
+  {
+    "keywords": [
+      "conan"
+    ],
+    "domains": [
+      "conan.io"
+    ]
+  },
+  {
+    "keywords": [
+      "xampp"
+    ],
+    "domains": [
+      "apachefriends.org"
+    ]
+  },
+  {
+    "keywords": [
+      "laragon"
+    ],
+    "domains": [
+      "laragon.org"
+    ]
+  },
+  {
+    "keywords": [
+      "phpstudy",
+      "小皮面板"
+    ],
+    "domains": [
+      "xp.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "宝塔",
+      "宝塔面板",
+      "bt panel",
+      "baota",
+      "aapanel"
+    ],
+    "domains": [
+      "bt.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "1panel"
+    ],
+    "domains": [
+      "1panel.cn"
+    ],
+    "repos": [
+      "github.com/1panel-dev/1panel"
+    ]
+  },
+  {
+    "keywords": [
+      "tableplus"
+    ],
+    "domains": [
+      "tableplus.com"
+    ]
+  },
+  {
+    "keywords": [
+      "beekeeper studio"
+    ],
+    "domains": [
+      "beekeeperstudio.io"
+    ]
+  },
+  {
+    "keywords": [
+      "pgadmin"
+    ],
+    "domains": [
+      "pgadmin.org"
+    ]
+  },
+  {
+    "keywords": [
+      "mysql workbench"
+    ],
+    "domains": [
+      "dev.mysql.com",
+      "mysql.com"
+    ]
+  },
+  {
+    "keywords": [
+      "redis insight"
+    ],
+    "domains": [
+      "redis.io"
+    ]
+  },
+  {
+    "keywords": [
+      "tiny rdm",
+      "tinyrdm"
+    ],
+    "domains": [
+      "redis.tinycraft.cc"
+    ],
+    "repos": [
+      "github.com/tiny-craft/tiny-rdm"
+    ]
+  },
+  {
+    "keywords": [
+      "studio 3t"
+    ],
+    "domains": [
+      "studio3t.com"
+    ]
+  },
+  {
+    "keywords": [
+      "mariadb"
+    ],
+    "domains": [
+      "mariadb.org"
+    ]
+  },
+  {
+    "keywords": [
+      "clickhouse"
+    ],
+    "domains": [
+      "clickhouse.com"
+    ]
+  },
+  {
+    "keywords": [
+      "duckdb"
+    ],
+    "domains": [
+      "duckdb.org"
+    ]
+  },
+  {
+    "keywords": [
+      "elasticsearch",
+      "kibana"
+    ],
+    "domains": [
+      "elastic.co"
+    ]
+  },
+  {
+    "keywords": [
+      "rabbitmq"
+    ],
+    "domains": [
+      "rabbitmq.com"
+    ]
+  },
+  {
+    "keywords": [
+      "kafka",
+      "apache kafka"
+    ],
+    "domains": [
+      "kafka.apache.org"
+    ]
+  },
+  {
+    "keywords": [
+      "tomcat",
+      "apache tomcat"
+    ],
+    "domains": [
+      "tomcat.apache.org"
+    ]
+  },
+  {
+    "keywords": [
+      "caddy"
+    ],
+    "domains": [
+      "caddyserver.com"
+    ]
+  },
+  {
+    "keywords": [
+      "traefik"
+    ],
+    "domains": [
+      "traefik.io"
+    ]
+  },
+  {
+    "keywords": [
+      "orbstack"
+    ],
+    "domains": [
+      "orbstack.dev"
+    ]
+  },
+  {
+    "keywords": [
+      "rancher desktop"
+    ],
+    "domains": [
+      "rancherdesktop.io"
+    ]
+  },
+  {
+    "keywords": [
+      "colima"
+    ],
+    "domains": [],
+    "repos": [
+      "github.com/abiosoft/colima"
+    ]
+  },
+  {
+    "keywords": [
+      "kubernetes",
+      "kubectl",
+      "minikube"
+    ],
+    "domains": [
+      "kubernetes.io",
+      "minikube.sigs.k8s.io"
+    ]
+  },
+  {
+    "keywords": [
+      "helm"
+    ],
+    "domains": [
+      "helm.sh"
+    ]
+  },
+  {
+    "keywords": [
+      "lens",
+      "openlens"
+    ],
+    "domains": [
+      "k8slens.dev"
+    ]
+  },
+  {
+    "keywords": [
+      "k9s"
+    ],
+    "domains": [
+      "k9scli.io"
+    ],
+    "repos": [
+      "github.com/derailed/k9s"
+    ]
+  },
+  {
+    "keywords": [
+      "terraform"
+    ],
+    "domains": [
+      "terraform.io",
+      "developer.hashicorp.com"
+    ]
+  },
+  {
+    "keywords": [
+      "vagrant"
+    ],
+    "domains": [
+      "developer.hashicorp.com",
+      "vagrantup.com"
+    ]
+  },
+  {
+    "keywords": [
+      "ansible"
+    ],
+    "domains": [
+      "ansible.com"
+    ]
+  },
+  {
+    "keywords": [
+      "jenkins"
+    ],
+    "domains": [
+      "jenkins.io"
+    ]
+  },
+  {
+    "keywords": [
+      "prometheus"
+    ],
+    "domains": [
+      "prometheus.io"
+    ]
+  },
+  {
+    "keywords": [
+      "grafana"
+    ],
+    "domains": [
+      "grafana.com"
+    ]
+  },
+  {
+    "keywords": [
+      "parallels",
+      "parallels desktop"
+    ],
+    "domains": [
+      "parallels.com"
+    ]
+  },
+  {
+    "keywords": [
+      "utm",
+      "utm虚拟机"
+    ],
+    "domains": [
+      "mac.getutm.app"
+    ]
+  },
+  {
+    "keywords": [
+      "proxyman"
+    ],
+    "domains": [
+      "proxyman.io",
+      "proxyman.com"
+    ]
+  },
+  {
+    "keywords": [
+      "mitmproxy"
+    ],
+    "domains": [
+      "mitmproxy.org"
+    ]
+  },
+  {
+    "keywords": [
+      "burp suite",
+      "burpsuite"
+    ],
+    "domains": [
+      "portswigger.net"
+    ]
+  },
+  {
+    "keywords": [
+      "nmap"
+    ],
+    "domains": [
+      "nmap.org"
+    ]
+  },
+  {
+    "keywords": [
+      "ghidra"
+    ],
+    "domains": [
+      "ghidra-sre.org"
+    ],
+    "repos": [
+      "github.com/nationalsecurityagency/ghidra"
+    ]
+  },
+  {
+    "keywords": [
+      "x64dbg"
+    ],
+    "domains": [
+      "x64dbg.com"
+    ],
+    "repos": [
+      "github.com/x64dbg/x64dbg"
+    ]
+  },
+  {
+    "keywords": [
+      "ida pro",
+      "hex-rays"
+    ],
+    "domains": [
+      "hex-rays.com"
+    ]
+  },
+  {
+    "keywords": [
+      "cheat engine"
+    ],
+    "domains": [
+      "cheatengine.org"
+    ]
+  },
+  {
+    "keywords": [
+      "ilspy"
+    ],
+    "domains": [],
+    "repos": [
+      "github.com/icsharpcode/ilspy"
+    ]
+  },
+  {
+    "keywords": [
+      "jadx"
+    ],
+    "domains": [],
+    "repos": [
+      "github.com/skylot/jadx"
+    ]
+  },
+  {
+    "keywords": [
+      "jmeter"
+    ],
+    "domains": [
+      "jmeter.apache.org"
+    ]
+  },
+  {
+    "keywords": [
+      "k6"
+    ],
+    "domains": [
+      "k6.io",
+      "grafana.com"
+    ]
+  },
+  {
+    "keywords": [
+      "playwright"
+    ],
+    "domains": [
+      "playwright.dev"
+    ]
+  },
+  {
+    "keywords": [
+      "cypress"
+    ],
+    "domains": [
+      "cypress.io"
+    ]
+  },
+  {
+    "keywords": [
+      "selenium"
+    ],
+    "domains": [
+      "selenium.dev"
+    ]
+  },
+  {
+    "keywords": [
+      "apipost"
+    ],
+    "domains": [
+      "apipost.cn"
+    ]
+  },
+  {
+    "keywords": [
+      "yaak"
+    ],
+    "domains": [
+      "yaak.app"
+    ]
+  },
+  {
+    "keywords": [
+      "arduino",
+      "arduino ide"
+    ],
+    "domains": [
+      "arduino.cc"
+    ]
+  },
+  {
+    "keywords": [
+      "platformio"
+    ],
+    "domains": [
+      "platformio.org"
+    ]
+  },
+  {
+    "keywords": [
+      "keil",
+      "keil mdk"
+    ],
+    "domains": [
+      "keil.com",
+      "arm.com"
+    ]
+  },
+  {
+    "keywords": [
+      "stm32cubemx",
+      "stm32cubeide"
+    ],
+    "domains": [
+      "st.com"
+    ]
+  },
+  {
+    "keywords": [
+      "kicad"
+    ],
+    "domains": [
+      "kicad.org"
+    ]
+  },
+  {
+    "keywords": [
+      "立创eda",
+      "easyeda"
+    ],
+    "domains": [
+      "lceda.cn",
+      "easyeda.com"
+    ]
+  },
+  {
+    "keywords": [
+      "altium",
+      "altium designer"
+    ],
+    "domains": [
+      "altium.com"
+    ]
+  },
+  {
+    "keywords": [
+      "mqttx"
+    ],
+    "domains": [
+      "mqttx.app"
+    ]
+  },
+  {
+    "keywords": [
+      "claude",
+      "claude code",
+      "claude desktop"
+    ],
+    "domains": [
+      "claude.ai",
+      "anthropic.com"
+    ]
+  },
+  {
+    "keywords": [
+      "chatgpt",
+      "codex"
+    ],
+    "domains": [
+      "chatgpt.com",
+      "openai.com"
+    ]
+  },
+  {
+    "keywords": [
+      "cline",
+      "roo code"
+    ],
+    "domains": [
+      "cline.bot",
+      "roocode.com"
+    ]
+  },
+  {
+    "keywords": [
+      "kiro"
+    ],
+    "domains": [
+      "kiro.dev"
+    ]
+  },
+  {
+    "keywords": [
+      "dify"
+    ],
+    "domains": [
+      "dify.ai"
+    ],
+    "repos": [
+      "github.com/langgenius/dify"
+    ]
+  },
+  {
+    "keywords": [
+      "n8n"
+    ],
+    "domains": [
+      "n8n.io"
+    ],
+    "repos": [
+      "github.com/n8n-io/n8n"
+    ]
+  },
+  {
+    "keywords": [
+      "fastcopy"
+    ],
+    "domains": [
+      "fastcopy.jp"
+    ]
+  },
+  {
+    "keywords": [
+      "freefilesync"
+    ],
+    "domains": [
+      "freefilesync.org"
+    ]
+  },
+  {
+    "keywords": [
+      "inno setup"
+    ],
+    "domains": [
+      "jrsoftware.org"
+    ]
+  },
+  {
+    "keywords": [
+      "nsis"
+    ],
+    "domains": [
+      "nsis.sourceforge.io"
+    ]
+  },
+  {
+    "keywords": [
+      "devtoys"
+    ],
+    "domains": [
+      "devtoys.app"
+    ],
+    "repos": [
+      "github.com/devtoys-app/devtoys"
+    ]
+  },
+  {
+    "keywords": [
+      "cyberduck"
+    ],
+    "domains": [
+      "cyberduck.io"
+    ]
+  },
+  {
+    "keywords": [
+      "rclone"
+    ],
+    "domains": [
+      "rclone.org"
+    ]
+  },
+  {
+    "keywords": [
+      "frp"
+    ],
+    "domains": [
+      "gofrp.org"
+    ],
+    "repos": [
+      "github.com/fatedier/frp"
+    ]
+  },
+  {
+    "keywords": [
+      "ngrok"
+    ],
+    "domains": [
+      "ngrok.com"
+    ]
+  },
+  {
+    "keywords": [
+      "cloudflared",
+      "cloudflare tunnel"
+    ],
+    "domains": [
+      "developers.cloudflare.com"
+    ],
+    "repos": [
+      "github.com/cloudflare/cloudflared"
+    ]
+  },
+  {
+    "keywords": [
+      "antigravity",
+      "google antigravity"
+    ],
+    "domains": [
+      "antigravity.google.com",
+      "antigravity.google"
+    ]
+  },
+  {
+    "keywords": [
+      "deepseek",
+      "深度求索"
+    ],
+    "domains": [
+      "deepseek.com"
+    ]
+  }
+]

@@ -1,0 +1,485 @@
+{
+  "extName": {
+    "message": "SafeDownload - Official Site Finder"
+  },
+  "extShortName": {
+    "message": "SafeDownload"
+  },
+  "extDesc": {
+    "message": "One-click official website detector on search results. Encrypted local API key storage, blazing fast non-thinking AI & built-in rules."
+  },
+  "actionTitle": {
+    "message": "SafeDownload - Click to detect official websites on this search page"
+  },
+  "cmdAnalyze": {
+    "message": "Detect official websites on current search page"
+  },
+  "badgeOfficial": {
+    "message": "✓ Official"
+  },
+  "badgeRepo": {
+    "message": "📦 Official Source"
+  },
+  "badgeAd": {
+    "message": "⚠ Ad"
+  },
+  "badgeSuspicious": {
+    "message": "⚠ Suspicious"
+  },
+  "badgeThirdParty": {
+    "message": "3rd-Party"
+  },
+  "badgeTooltipPrefix": {
+    "message": "SafeDownload"
+  },
+  "badgeDomainLabel": {
+    "message": "Domain"
+  },
+  "fabLabel": {
+    "message": "Find Official"
+  },
+  "fabLoading": {
+    "message": "Scanning..."
+  },
+  "fabTooltip": {
+    "message": "SafeDownload: Click to identify official websites (drag vertically to move)"
+  },
+  "toastUnsupported": {
+    "message": "SafeDownload only runs on Google / Bing / Baidu / DuckDuckGo search result pages."
+  },
+  "toastLoading": {
+    "message": "SafeDownload: Scanning domains on this page..."
+  },
+  "toastNoItems": {
+    "message": "No search result links detected. Refresh the page and try again."
+  },
+  "toastDoneLocal": {
+    "message": "Instant match: $1 official · $2 risk (0 AI cost)"
+  },
+  "toastDoneLocalNoKey": {
+    "message": "Built-in list matched: $1 official · $2 risk (no API key needed)"
+  },
+  "toastDoneCache": {
+    "message": "Done (cached): $1 official · $2 risk"
+  },
+  "toastDoneLlm": {
+    "message": "Done ($1ms): $2 official · $3 risk"
+  },
+  "toastNeedConfig": {
+    "message": "Not in built-in list. Add an OpenAI-compatible API key for full coverage."
+  },
+  "toastNeedUnlock": {
+    "message": "API key vault is locked. Enter your master passphrase to unlock this session."
+  },
+  "toastWrongPassphrase": {
+    "message": "Incorrect passphrase. Please try again."
+  },
+  "toastErrorPrefix": {
+    "message": "Detection error: "
+  },
+  "toastCloseTip": {
+    "message": "Close"
+  },
+  "btnOpenOptions": {
+    "message": "Open Settings"
+  },
+  "btnClearBadges": {
+    "message": "Clear"
+  },
+  "btnSettings": {
+    "message": "Settings"
+  },
+  "btnUnlock": {
+    "message": "Unlock & Scan"
+  },
+  "placeholderPassphrase": {
+    "message": "Enter master passphrase..."
+  },
+  "btnSubmitSoftware": {
+    "message": "Submit \"$1\""
+  },
+  "btnRequestSoftware": {
+    "message": "Submit \"$1\""
+  },
+  "btnSubmitSoftwareTip": {
+    "message": "Only submits software name & locale (no URLs or browsing history)"
+  },
+  "btnAlreadySubmitted": {
+    "message": "✓ \"$1\" Submitted"
+  },
+  "btnSubmitting": {
+    "message": "Submitting..."
+  },
+  "btnSubmitted": {
+    "message": "✓ Submitted"
+  },
+  "btnSubmitUnconfigured": {
+    "message": "Cloud service coming soon"
+  },
+  "btnSubmitFailed": {
+    "message": "Submit failed"
+  },
+  "btnRateLimited": {
+    "message": "Daily limit reached (5/day)"
+  },
+  "btnCooldown": {
+    "message": "Please wait 10s"
+  },
+  "optTitle": {
+    "message": "SafeDownload Settings"
+  },
+  "optBrandTitle": {
+    "message": "SafeDownload"
+  },
+  "optSubtitle": {
+    "message": "On-demand search page detector · Local AES-GCM-256 encrypted keys · Zero telemetry"
+  },
+  "optSec1Title": {
+    "message": "1. AI Providers (Multi-Key)"
+  },
+  "optAddProvider": {
+    "message": "+ Add Provider"
+  },
+  "optFallbackLabel": {
+    "message": "Auto-fallback to next provider with key when primary fails"
+  },
+  "optEditProviderTitle": {
+    "message": "Edit Provider: $1"
+  },
+  "optNewProviderTitle": {
+    "message": "Add AI Provider"
+  },
+  "optPresetsLabel": {
+    "message": "Presets:"
+  },
+  "optPresetQwen": {
+    "message": "Qwen"
+  },
+  "optPresetSiliconflow": {
+    "message": "SiliconFlow"
+  },
+  "optFieldName": {
+    "message": "Name"
+  },
+  "optFieldModel": {
+    "message": "Model (Fast Non-thinking)"
+  },
+  "optFieldApiKey": {
+    "message": "API Key (Encrypted locally, leave blank to keep)"
+  },
+  "optModelAdvSummary": {
+    "message": "Model Advanced Options (Non-thinking / Timeout / JSON)"
+  },
+  "optThinkingLabel": {
+    "message": "Disable Thinking Parameter"
+  },
+  "optThinkingNone": {
+    "message": "Default (None, best compatibility)"
+  },
+  "optThinkingCustom": {
+    "message": "Custom Extra JSON"
+  },
+  "optTimeoutLabel": {
+    "message": "Timeout (ms)"
+  },
+  "optCustomExtraLabel": {
+    "message": "Custom Extra Body JSON"
+  },
+  "optJsonFormatLabel": {
+    "message": "Enable response_format: json_object"
+  },
+  "optSaveProvider": {
+    "message": "Save Provider"
+  },
+  "optCancel": {
+    "message": "Cancel"
+  },
+  "optNoKey": {
+    "message": "No Key"
+  },
+  "optTest": {
+    "message": "Test"
+  },
+  "optEdit": {
+    "message": "Edit"
+  },
+  "optDelete": {
+    "message": "Del"
+  },
+  "optTesting": {
+    "message": "Testing..."
+  },
+  "optErrNoPermission": {
+    "message": "Host permission was not granted for this endpoint"
+  },
+  "optErrVaultLocked": {
+    "message": "Vault is locked. Unlock it in Advanced Security Settings first"
+  },
+  "optErrProviderNoKey": {
+    "message": "No API key configured for this provider. Click Edit to add one"
+  },
+  "optErrEmptyBaseOrModel": {
+    "message": "Base URL and Model cannot be empty"
+  },
+  "optErrInvalidExtraJson": {
+    "message": "Invalid Custom Extra JSON format"
+  },
+  "optErrSaveFailed": {
+    "message": "Save failed"
+  },
+  "optSec2Title": {
+    "message": "2. Official Website Cache"
+  },
+  "optUpdateCache": {
+    "message": "Update Cache"
+  },
+  "optClearRemote": {
+    "message": "Reset"
+  },
+  "optClearLearned": {
+    "message": "Clear Learned"
+  },
+  "optRulesLoading": {
+    "message": "Loading built-in list..."
+  },
+  "optRulesSummary": {
+    "message": "Built-in $1 · Cloud $2 · Learned $3"
+  },
+  "optRulesUpdatedAt": {
+    "message": "Cloud table ($1) updated: $2"
+  },
+  "optRulesNotFetched": {
+    "message": "Using built-in list (click Update Cache to check latest cloud rules)"
+  },
+  "optRulesComingSoon": {
+    "message": "Cloud cache coming soon. $1 built-in rules active."
+  },
+  "optRulesFetching": {
+    "message": "Fetching latest cloud rules for your locale..."
+  },
+  "optRulesUpdatedOk": {
+    "message": "Updated! Cached $1 rules (locale: $2)"
+  },
+  "optRulesCleared": {
+    "message": "Cloud cache cleared. Using $1 built-in rules."
+  },
+  "optLearnedCleared": {
+    "message": "Local AI-learned rules cleared."
+  },
+  "optRulesUpdateFailed": {
+    "message": "Update failed"
+  },
+  "optSec3Title": {
+    "message": "3. Preferences"
+  },
+  "optSkipAiTitle": {
+    "message": "Skip AI when built-in/cached list finds official site"
+  },
+  "optSkipAiDesc": {
+    "message": "Enabled by default: 0ms instant badge with 0 API cost"
+  },
+  "optFabTitle": {
+    "message": "Right-edge floating button (Search pages only)"
+  },
+  "optFabDesc": {
+    "message": "Auto-hidden on right edge; unregistered when off. You can also click the toolbar icon or press Alt+Shift+S"
+  },
+  "optShowDomainTitle": {
+    "message": "Show domain name on right-side badge"
+  },
+  "optShowDomainDesc": {
+    "message": "Display root domain next to the verdict badge"
+  },
+  "optShowThirdPartyTitle": {
+    "message": "Show gray '3rd-Party' badges"
+  },
+  "optShowThirdPartyDesc": {
+    "message": "Turn off to only highlight official & risk results"
+  },
+  "optFabNoPerm": {
+    "message": "Search page host permission was not granted"
+  },
+  "optFabEnabled": {
+    "message": "Floating button registered on search pages (refresh search tab to take effect)"
+  },
+  "optFabDisabled": {
+    "message": "Floating button unregistered"
+  },
+  "optSaved": {
+    "message": "Saved"
+  },
+  "optSec4Title": {
+    "message": "4. Feedback"
+  },
+  "optFeedbackLabel": {
+    "message": "Message (4–400 chars)"
+  },
+  "optFeedbackPlaceholder": {
+    "message": "Share bugs, false positives, or feature ideas (do not include personal secrets)..."
+  },
+  "optSubmitFeedback": {
+    "message": "Submit Feedback"
+  },
+  "optCopyFeedback": {
+    "message": "Copy Text"
+  },
+  "optFeedbackInvalidLen": {
+    "message": "Feedback must be between 4 and 400 characters"
+  },
+  "optFeedbackOk": {
+    "message": "Thank you! Your feedback has been submitted."
+  },
+  "optFeedbackRateLimited": {
+    "message": "Daily submission limit reached (5/day). Please try again tomorrow."
+  },
+  "optFeedbackCooldown": {
+    "message": "Submitting too fast. Please wait 10 seconds."
+  },
+  "optFeedbackGithubOpened": {
+    "message": "Opened GitHub Issues feedback page"
+  },
+  "optFeedbackComingSoon": {
+    "message": "Cloud feedback coming soon. Click Copy Text to save your message."
+  },
+  "optFeedbackCopied": {
+    "message": "Copied to clipboard"
+  },
+  "optFeedbackCopyFailed": {
+    "message": "Copy failed. Please copy manually."
+  },
+  "optFeedbackFailed": {
+    "message": "Submit failed, please retry later."
+  },
+  "optSec5Summary": {
+    "message": "Advanced Security Settings (API Key Master Lock)"
+  },
+  "optVaultTitle": {
+    "message": "API Key Encryption Vault"
+  },
+  "optVaultHint": {
+    "message": "All keys are stored strictly in local chrome.storage.local (never synced) and encrypted via Web Crypto AES-GCM-256 inside the isolated Background Worker. For defense against local disk-reading malware, enable Master Passphrase Lock."
+  },
+  "optVaultModeLabel": {
+    "message": "Encryption Mode"
+  },
+  "optVaultModeDevice": {
+    "message": "Device Encryption (Seamless, blocks plaintext disk scan)"
+  },
+  "optVaultModePassphrase": {
+    "message": "Master Passphrase Lock (PBKDF2 600k + memory session)"
+  },
+  "optVaultPassLabel": {
+    "message": "Master Passphrase (min 6 chars, never stored)"
+  },
+  "optVaultPassPlaceholder": {
+    "message": "Enter master passphrase"
+  },
+  "optVaultApply": {
+    "message": "Apply Mode"
+  },
+  "optVaultUnlock": {
+    "message": "Unlock Session"
+  },
+  "optVaultLock": {
+    "message": "Lock Now"
+  },
+  "optVaultClearAll": {
+    "message": "Clear All Keys"
+  },
+  "optVaultBadgeUnlocked": {
+    "message": "Passphrase · Unlocked"
+  },
+  "optVaultBadgeLocked": {
+    "message": "Passphrase · Locked"
+  },
+  "optVaultSwitchedPass": {
+    "message": "Switched to Master Passphrase mode (PBKDF2 600k + memory session)"
+  },
+  "optVaultSwitchedDevice": {
+    "message": "Switched to Device AES-GCM-256 mode"
+  },
+  "optVaultEnterPass": {
+    "message": "Please enter the master passphrase first"
+  },
+  "optVaultUnlockedOk": {
+    "message": "Browser session unlocked"
+  },
+  "optVaultLockedOk": {
+    "message": "Session key cleared and locked"
+  },
+  "optVaultClearedOk": {
+    "message": "All locally encrypted API keys cleared"
+  },
+  "optSwitchFailed": {
+    "message": "Failed to switch mode"
+  },
+  "errKeyEmpty": {
+    "message": "API key cannot be empty"
+  },
+  "errVaultLockedSave": {
+    "message": "Vault is locked. Unlock it first before saving a new key"
+  },
+  "errVaultUnlockBeforeSwitch": {
+    "message": "Please unlock the current passphrase before switching mode"
+  },
+  "errVaultWrongOldPass": {
+    "message": "Current passphrase verification failed"
+  },
+  "errPassTooShort": {
+    "message": "Master passphrase must be at least 6 characters"
+  },
+  "errRemoteRulesInvalid": {
+    "message": "Invalid remote rules format; expected JSON array or { rules: [...] }"
+  },
+  "errRemoteRulesNotConfigured": {
+    "message": "Remote rules URL is not configured"
+  },
+  "errRemoteRulesHttp": {
+    "message": "Failed to fetch remote rules (HTTP $1)"
+  },
+  "errEmptyBaseUrl": {
+    "message": "Base URL cannot be empty"
+  },
+  "errInsecureHttpUrl": {
+    "message": "Remote Base URL must use HTTPS (HTTP is allowed for localhost only)"
+  },
+  "errEmptyModelResp": {
+    "message": "Empty model response"
+  },
+  "errRequestTimeout": {
+    "message": "Request timeout"
+  },
+  "errTestTimeout": {
+    "message": "Timeout (12s)"
+  },
+  "errAllProvidersFailed": {
+    "message": "All providers failed"
+  },
+  "errUnknown": {
+    "message": "Unknown error"
+  },
+  "errUnlockRateLimited": {
+    "message": "Too many wrong attempts, please wait $1s"
+  },
+  "optDefaultProviderName": {
+    "message": "Default Provider"
+  },
+  "optUnnamedProvider": {
+    "message": "Unnamed"
+  },
+  "optCustomProvider": {
+    "message": "Custom"
+  },
+  "optLangBadge": {
+    "message": "lang: $1"
+  },
+  "optFooterText": {
+    "message": "SafeDownload · PolyForm Noncommercial 1.0.0 · Chrome & Microsoft Edge"
+  },
+  "optDeleteKey": {
+    "message": "Remove API Key"
+  },
+  "optKeyCleared": {
+    "message": "API Key removed"
+  }
+}
